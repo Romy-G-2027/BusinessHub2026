@@ -62,9 +62,14 @@ h2 {
    font-weight: 300;
    color: #BC7C03;
    border: 0.5px solid #BC7C03;
-
-
 }
+.googleButton:hover {
+   background-color: #DFB361;
+   color:aliceblue;
+   border: none;
+   font-weight: 600;
+}
+
 a {
    color: #BC7C03;
    text-decoration: none;

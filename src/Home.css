@@ -1,99 +1,265 @@
 /*global*/
-
-
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap');
 
 
 .Home {
-   background-color: #FFFBEB;
-   min-height: 100vh;
-   text-align: center;
-   font-family: "Poppins", sans-serif;
-   color: #000000;
+  background-color: #FFFBEB;
+  min-height: 100vh;
+  height: 2400px;
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+  color: #000000;
 }
-button {
-   background-color: #DFB361;
-   font-family: 'Poppins', sans-serif;
-   font-size: 15px;
-   font-weight: bold;
-   color: rgb(255, 255, 255);
-   padding: 12px 24px;
-   border: none;
-   border-radius: 8px;
-   cursor: pointer;
+.Title {
+  margin-top: 65px;
+  margin-bottom:45px;
 
-
-   margin-top: 10px;
-   margin-bottom: 10px;
-
-
-}
-/*hero*/
-.Home .hero {
-   display: grid;
-   grid-template-columns: 1fr 1fr;
-   gap: 2rem;
-}
-.Home .hP-introContainer{
-   display: grid;
-   grid-template-columns: repeat(1, lfr);
-   gap: 15px;
-   margin-bottom: 50px;
-   margin-top: 49px;
-   margin-left: 13px;
 }
 .Home h1 {
-   color: #000000;
-   font-size: 42px;
+  color: #000000;
+  font-size: 42px;
 }
-.home  p {
-   box-sizing: border-box;
+.Home  p {
+  box-sizing: border-box;
+  width: 600px;
+  padding: 15px;
+  margin-bottom: 25px;
 }
+
+
+button {
+  background-color: #DFB361;
+  font-family: 'Poppins', sans-serif;
+  font-size: 15px;
+  font-weight: bold;
+  color: rgb(255, 255, 255);
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+
+  margin-top: 10px;
+  margin-bottom: 10px;
+
+}
+
+button:hover {
+  background-color: white;
+  border: 2px solid #DFB361;
+  color: #DFB361;
+}
+
+/*hero*/
+.Home .hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.Home .hP-introContainer{
+  display: grid;
+  grid-template-columns: repeat(1, lfr);
+  gap: 15px;
+
+  margin-top: 49px;
+  margin-left: 13px;
+}
+#BHTitle {
+  font-size: 85px;
+  font-family: 'Poppins', sans-serif;
+  margin-left: 20px;
+}
+
+.Home .hP-introContainer p {
+  text-align: left;
+}
+
 .Home button {
- 
-   justify-self: center;
-   align-self: center;
-   max-width: 150px;
-   min-width: 55px;
-   max-height: 100px;
-   min-height: 30px;
-   width: 150px !important;
-   height: 45px !important;
+  justify-self: center;
+  align-self: center;
+  max-width: 150px;
+  min-width: 55px;
+  max-height: 100px;
+  min-height: 30px;
+  width: 150px !important;
+  height: 45px !important;
 }
 .Home h2 {
-   color: black;
+  color: black;
 }
+
 .Home .golden-street {
-   width: 343px;
-   height: 341px;
-   margin-top: 32px;
+  width: 343px;
+  height: 341px;
+  margin-top: 32px;
 }
+
 /*About*/
 .Home .aboutInformation {
-   display: grid;
-   grid-template-columns: 2fr 2fr;
-   gap: 2rem;
-   font-size: 13px;
- 
+  display: grid;
+  grid-template-columns: 450px 2fr;
+  gap: 2rem;
+  font-size: 13px;
 }
 .Home .aboutInformation .cityView {
-   width: 341px;
-   height: 441px;
+  width: 341px;
+  height: 451px;
+}
+
+.Home .aboutInformation .leftColumn {
+  background-color: transparent;
+}
+
+.Home .aboutInformation .rightColumn {
+  margin-right: 30px;
+}
+.Home .aboutInformation .aboutBox p{
+  font-size: 12px;
+  line-height: 25px;
+  text-align: left;
 }
 .Home .aboutInformation .percentagesContainer {
-   display: grid;
-   grid-template-columns: 1fr 1fr 1fr;
-   margin-right: 10px;
-   font-size: 10px;
-   line-height: 13px;
-   border-radius: 0px;
-   background-color:#F2E0BE;
-   span {
-       font-size: 7px;
-   }
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  width: 600px;
+  height: 160px;
+
+  margin-right: 10px;
+  font-size: 8px;
+  line-height: 11px;
+  border-radius: 0px;
+  background-color:#F2E0BE;
 }
 
+.Home .aboutInformation .percentagesContainer .percentagesBox {
+   padding: 5px;
+}
+
+.Home .aboutInformation .percentagesContainer .percentagesBox h3 {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 50px;
+  font-size: 30px;
+}
+
+.Home .WWOContainer {
+   margin-bottom: 0%;
+}
+
+.Home .iconFlexbox{
+  display: flex;
+  justify-content: center; /* Centers columns horizontally */
+
+  gap: 50px;               /* Adds space between columns */
+ 
+}
+
+.iconinfo {
+  display: grid;
+  grid-template-columns: 2fr 2fr 2fr;
+  box-sizing: border-box;
+  width: 900px;
+
+  
+  margin-top: 100px;
+}
+
+.miniIcons {
+   width: 70px;
+   height: 70px;
+   align-items: center;
+}
+
+/* card*/
 
 
 
+.testimonialsContainer .Hcard {
+  max-height: 250px;
+  position: relative;
+  margin-top: 100px;
+}
 
+.Home .testimonialsFlexbox {
+  display:flex;
+  justify-content: center;
+  width: 100%;
+  
+}
 
+.Home .testimonialsinfo {
+  display: grid;
+  grid-template-columns: repeat(3, 250px);
+  justify-content: center;
+  gap: 100px;
+  width: fit-content;
+  margin: 0 auto;
+}
+
+.Home .HblackSquare{
+  background-color: black;
+  width:250px;
+  min-height: 150px;
+  height: 160px;
+  position: absolute;
+
+  top: -15px;
+  left:15px;
+}
+.Home .Hcard .TprofPic {
+  position: absolute;
+  width: 70px;
+  height: 70px;
+  top: -60px;
+  left: 90px;
+}
+
+.Home .Hcard .HwhiteSquare {
+  background-color: #fff7e8;
+  width: 250px;
+  min-height: 150px;
+  height: 160px;
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  box-sizing: border-box;
+  padding: 10px;
+  border: solid 1px;
+  border-color: #BC7C03;
+}
+.Home .Hcard .HnameTag{
+  font-size: 16px;
+  margin: 0;
+
+}
+
+.Home .Hcard .Hstars{
+  width: 100px;
+  height: 50px;
+}
+
+.Home .Hcard .Hdescription {
+  position: static;
+  transform: none;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+
+  font-size: 12px;
+  text-align: center;
+}
+
+.Home .testimonialsContainer .Hcard .HwhiteSquare p{
+  font-size: 10px;
+  line-height: 1.4;
+  font-weight: 400;
+  width: 100%;
+  margin:0;
+  padding:10px;
+  box-sizing: border-box;
+  text-align: center;
+}
