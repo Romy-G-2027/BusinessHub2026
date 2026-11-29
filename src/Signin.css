@@ -13,7 +13,7 @@
 
 #BHLogo {
    max-height: 210px;
-   max-width: 300;
+   max-width: 300px;
    height: 331px;
    width: 470px;
 }
@@ -21,7 +21,7 @@
 
 
 
-h2 {
+.Signin h2 {
    color: black  ;
 }
 
@@ -32,23 +32,25 @@ h2 {
 }
 .Signin .naming .inputBox{
    width: 200px;
+   font-size: 12px;
+   padding-left: 5px;
 }
 
 
-#name {
+#firstNameContainer {
    justify-self: end;
    margin-right: 5px;
 
 
 }
-#lastName {
+#lastNameContainer {
    justify-self: start;
    margin-left: 5px;
 }
 
 
-.rigthcolumn {
-   margin-right: 300px;
+.rigthColumn {
+   margin-top: 50px;
    justify-content: center;
 }
 .Signin .inputBox {
@@ -74,5 +76,15 @@ h2 {
 
 }
 
+.Signin .inpLabel {
+   text-align: left;
+}
+.Signin .inpLabelC2 {
+    text-align: left;
+    padding-left: 0;
+}
 
-
+.Signin form {
+   width: 410px;
+   margin: 0 auto;
+}

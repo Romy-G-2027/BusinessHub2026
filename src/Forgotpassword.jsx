@@ -1,8 +1,9 @@
-import { Link } from 'react-router-dom'
+import { Link, useNavigate } from 'react-router-dom';
 import "./Forgotpassword.css"
 
 
 function Forgotpassword () {
+    const navigate = useNavigate();
    return(
        <div className="Forgotpassword" id="Forgotpassword">
 
@@ -18,24 +19,31 @@ function Forgotpassword () {
                    <h2>Reset Password</h2>
                </div>
 
-
-               <div>
-                   <div>
-                       <p><label htmlFor="Email">Email Adress</label></p>
-                       <input type="email" className="inputBox"/>
-                   </div>
-
-
-                   <div>
-                       <p><label htmlFor="password">Password</label></p>
-                       <input type="password" className="inputBox"/>
-                   </div>
-               </div>
+                <form onSubmit={(e) => {e.preventDefault(); navigate("/Login");}}>
+                    <div>
+                        <div>
+                            <p className="inpLabel"><label htmlFor="Email">Email Adress</label></p>
+                            <input id="Email" type="email" className="inputBox" required/>
+                        </div>
 
 
-               <div>
-                   <button> Reset Password </button>
-               </div>
+                        <div>
+                            <p className="inpLabel"><label htmlFor="newPassword"> New Password</label></p>
+                            <input id="newPassword" type="password" className="inputBox" required/>
+                        </div>
+
+                        <div>
+                            <p className="inpLabel"><label htmlFor="repeatNewPassword"> Repeat New Password</label></p>
+                            <input type="password" id="repeatNewPassword" className="inputBox" required/>
+                        </div>
+                    </div>
+
+
+                    <div>
+                        <button type="submit"> Reset Password </button>
+                    </div>
+               </form>
+               
 
 
                <div id="links">
