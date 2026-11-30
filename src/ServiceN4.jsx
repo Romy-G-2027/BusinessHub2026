@@ -1,4 +1,4 @@
-import "./ServiceN1.css"
+import "./ServiceN4.css"
 import {Clock, Crown, Check, ShieldAlert, SendHorizontal, Package, DollarSign, X, CalendarClock, ChevronLeft, ClipboardList, Square, ShoppingCartPlus } from "lucide-react";
 import React, { useState } from "react";
 import MakeOrder from "./MarketplacePOP";
@@ -7,21 +7,21 @@ function ServiceNumber4({ onAddToCart }) {
     /*const [showBox, setShowBox] = usestate(false);*/
     const [isOpen, setIsOpen] = useState(false);
     return (
-        <div className="Services">
-            <p className="tinyMarketplace">Marketplace</p>
-            <h2 className="ST">12 Social Media Posts</h2> 
-            <span className="PriceN">$14.99</span>
-            <img src="public/Images/Service4.png" alt="LogoDesign" className="ServiceImage" />
-            <p className="ServiceName">12 Social Media Posts</p>
-            <Clock className="time" size={24} />
-            <span className="weeks">5-10 Days</span>
-            <span className="rates"><span className="stars2">★★★★★ </span><span className="NumberOfRates2">(25)</span></span>
-            <p className="Tag">Advertisements</p>
-            <p className="Tag">Social Media</p>
+        <div className="Servicesf">
+            <p className="tinyMarketplacef">Marketplace</p>
+            <h2 className="STf">12 Social Media Posts</h2> 
+            <span className="PriceNf">$14.99</span>
+            <img src="public/Images/Service4.png" alt="LogoDesign" className="ServiceImagef" />
+            <p className="ServiceNamef">12 Social Media Posts</p>
+            <Clock className="timef" size={24} />
+            <span className="weeksf">5-10 Days</span>
+            <span className="ratesf"><span className="stars2">★★★★★ </span><span className="NumberOfRates2f">(25)</span></span>
+            <p className="Tagf">Advertisements</p>
+            <p className="Tagf">Social Media</p>
 
-            <a href="./Marketplace"><ChevronLeft className="back" size={24}/></a>
+            <a href="./Marketplace"><ChevronLeft className="backf" size={24}/></a>
 
-            <button onClick={() => setIsOpen(true)} className="addToCart">
+            <button onClick={() => setIsOpen(true)} className="addToCartf">
                Add To Cart
             </button>
            {/* { showBox && (
@@ -33,87 +33,87 @@ function ServiceNumber4({ onAddToCart }) {
            )} */}
         {/*</div>*/}
 
-            <hr className="Divider"/> {/* Line */}
+            <hr className="Dividerf"/> {/* Line */}
 
-            <h2 className="Description">Description</h2>
-            <Check className="check"size={24} />
-            <p className="Descriptioni">Twelve Custom Post Designs: A collection of twelve professionally
+            <h2 className="Descriptionf">Description</h2>
+            <Check className="checkf"size={24} />
+            <p className="Descriptionif">Twelve Custom Post Designs: A collection of twelve professionally
              designed social media graphics tailored to your business, with layouts suitable for promotions,
               announcements, product highlights, and service showcases.</p>
-            <Check className="check" size={24} />
-            <p className="Descriptioni">Branded Promotional Content: Visually engaging compositions that 
+            <Check className="checkf" size={24} />
+            <p className="Descriptionif">Branded Promotional Content: Visually engaging compositions that 
             incorporate your brand colors, logo, typography, and relevant imagery to communicate
              your business message clearly.</p>
-            <Check className="check" size={24} />
-            <p className="Descriptioni">Varied Content Layouts: A selection of visual formats designed to 
+            <Check className="checkf" size={24} />
+            <p className="Descriptionif">Varied Content Layouts: A selection of visual formats designed to 
             accommodate different types of posts, helping your social media content maintain variety while 
             following a consistent design direction.</p>
-            <Check className="check" size={24} />
-            <p className="Descriptioni">Platform-Ready Graphics: Digital designs prepared in suitable 
+            <Check className="checkf" size={24} />
+            <p className="Descriptionif">Platform-Ready Graphics: Digital designs prepared in suitable 
             dimensions for your selected social media platforms, with clear text placement and
              carefully balanced visual elements.</p>
 
-            <hr className="DividerTw"/> {/* Line */}
+            <hr className="DividerTwf"/> {/* Line */}
 
-            <ShieldAlert className="alert" size={24} />
-            <span className="Notice">Important Notice</span>
-            <p className="NoticeText">Lorem ipsum dolor sit amet, consectetur adipiscing elit,
+            <ShieldAlert className="alertf" size={24} />
+            <span className="Noticef">Important Notice</span>
+            <p className="NoticeTextf">Lorem ipsum dolor sit amet, consectetur adipiscing elit,
             sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim
             veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
             consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum
             dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, 
             sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
 
-            <hr className="DividerTH" /> {/* Line */}
-            <p className="DescriptionT">Feedback</p>
+            <hr className="DividerTHf" /> {/* Line */}
+            <p className="DescriptionTf">Feedback</p>
 
-            <div className="allfeedback">
-                <div className="Feedback">
+            <div className="allfeedbackf">
+                <div className="Feedbackf">
                     
-                    <div className="SmallBlackSquare"/>
-                    <div className="SmallWhiteSquare"/>
-                    <p className="quotationMarksP1">"</p>
-                    <p className="feedbackText">The twelve designs gave my page a consistent visual style while allowing each post to communicate 
+                    <div className="SmallBlackSquaref"/>
+                    <div className="SmallWhiteSquaref"/>
+                    <p className="quotationMarksP1f">"</p>
+                    <p className="feedbackTextf">The twelve designs gave my page a consistent visual style while allowing each post to communicate 
                     something different about my business</p>
-                    <p className="quotationMarksP2">"</p>
-                    <img src="public/Images/Feedback1.jpg" alt="ChloeMartin" width="200" height="200" className="avatar"/>
-                    <p className="FeedbackWriter">Chloe Martin</p>
-                    <p className="FeedbackStars">★★★★★</p>
+                    <p className="quotationMarksP2f">"</p>
+                    <img src="public/Images/Feedback1.jpg" alt="ChloeMartin" width="200" height="200" className="avatarf"/>
+                    <p className="FeedbackWriterf">Chloe Martin</p>
+                    <p className="FeedbackStarsf">★★★★★</p>
 
                 </div>
 
-                <div className="Feedback">
+                <div className="Feedbackf">
                     
-                    <div className="SmallBlackSquare"/>
-                    <div className="SmallWhiteSquare"/>
-                    <p className="quotationMarksP1">"</p>
-                    <p className="feedbackText">The graphics were polished, well structured, and ready to use, making it 
+                    <div className="SmallBlackSquaref"/>
+                    <div className="SmallWhiteSquaref"/>
+                    <p className="quotationMarksP1f">"</p>
+                    <p className="feedbackTextf">The graphics were polished, well structured, and ready to use, making it 
                     easier to organize my upcoming social media content.</p>
-                    <p className="quotationMarksP2">"</p>
-                    <img src="public/Images/Feedback2.jpg" alt="AdamFarouk" width="200" height="200" className="avatar"/>
-                    <p className="FeedbackWriter">Adam Farouk</p>
-                    <p className="FeedbackStars">★★★★★</p>
+                    <p className="quotationMarksP2f">"</p>
+                    <img src="public/Images/Feedback2.jpg" alt="AdamFarouk" width="200" height="200" className="avatarf"/>
+                    <p className="FeedbackWriterf">Adam Farouk</p>
+                    <p className="FeedbackStarsf">★★★★★</p>
 
                 </div>
 
-                <div className="Feedback">
+                <div className="Feedbackf">
                     
-                    <div className="SmallBlackSquare"/>
-                    <div className="SmallWhiteSquare"/>
-                    <p className="quotationMarksP1">"</p>
-                    <p className="feedbackText">I liked how the designs balanced creativity with readability while keeping my 
+                    <div className="SmallBlackSquaref"/>
+                    <div className="SmallWhiteSquaref"/>
+                    <p className="quotationMarksP1f">"</p>
+                    <p className="feedbackTextf">I liked how the designs balanced creativity with readability while keeping my 
                     business branding consistent throughout the collection.</p>
-                    <p className="quotationMarksP2">"</p>
-                    <img src="public/Images/Feedback3.jpg" alt="SophiaBennett" width="200" height="200" className="avatar"/>
-                    <p className="FeedbackWriter">Isabella Reed</p>
-                    <p className="FeedbackStars">★★★★☆</p>
+                    <p className="quotationMarksP2f">"</p>
+                    <img src="public/Images/Feedback3.jpg" alt="SophiaBennett" width="200" height="200" className="avatarf"/>
+                    <p className="FeedbackWriterf">Isabella Reed</p>
+                    <p className="FeedbackStarsf">★★★★☆</p>
                     
                 </div>
             </div>
 
-            <input type="search" placeholder="| GIVE FEEDBACK HERE" className="typeF"/>
-            <span className="urate">☆☆☆☆☆</span>
-            <SendHorizontal className="send"size={24} />
+            <input type="search" placeholder="| GIVE FEEDBACK HERE" className="typeFf"/>
+            <span className="uratef">☆☆☆☆☆</span>
+            <SendHorizontal className="sendf"size={24} />
 
             <MakeOrder
                 isOpen={isOpen}
