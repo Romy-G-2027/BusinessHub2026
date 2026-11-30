@@ -1,78 +1,66 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap');
 
-
 .Signin {
-   display: grid;
-   grid-template-columns: 2fr 2fr;
-   background-color: #FFFBEB;
-   text-align: center;
-   height: 700px;
+    display: grid;
+    grid-template-columns: 2fr 2fr;
+    background-color: #FFFBEB;
+    text-align: center;
+    height: 700px;
 }
-
 
 #BHLogo {
-   max-height: 210px;
-   max-width: 300;
-   height: 331px;
-   width: 470px;
-}
-
-
+    max-height: 210px;
+    max-width: 300;
+    height: 331px;
+    width: 470px;
+ }
 
 
 h2 {
-   color: black  ;
+    color: black  ;
 }
-
 
 .naming {
-   display: grid;
-   grid-template-columns: 1fr 1fr;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
 }
 .Signin .naming .inputBox{
-   width: 200px;
+    width: 200px;
 }
 
-
 #name {
-   justify-self: end;
-   margin-right: 5px;
-
+    justify-self: end;
+    margin-right: 5px;
 
 }
 #lastName {
-   justify-self: start;
-   margin-left: 5px;
+    justify-self: start;
+    margin-left: 5px;
 }
-
 
 .rigthcolumn {
-   margin-right: 300px;
-   justify-content: center;
+    margin-right: 300px;
+    justify-content: center;
 }
 .Signin .inputBox {
-   border: none;
-   border-radius: 13PX;
-   background-color: rgb(223 179 97 / 50%);
-   margin-bottom: 15px;
-   width: 410px;
-   height: 25px;
-}
-
+    border: none;
+    border-radius: 13PX;
+    background-color: rgb(223 179 97 / 50%);
+    margin-bottom: 15px;
+ 
+    width: 410px;
+    height: 25px;
+ }
 
 .Signin button {
-   margin-top: 15px ;
+    margin-top: 15px ;
 }
 .Signin .googleButton {
-   background-color: #FFFBEB;
-   border-radius: 50px;
-   font-weight: 300;
-   color: #BC7C03;
-   border: 0.5px solid #BC7C03;
-
+    background-color: #FFFBEB;
+    border-radius: 50px;
+    font-weight: 300;
+    color: #BC7C03;
+    border: 0.5px solid #BC7C03;
 
 }
-
-
-

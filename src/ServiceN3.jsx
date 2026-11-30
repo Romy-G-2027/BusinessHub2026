@@ -1,23 +1,28 @@
-import "./ServiceN1.css"
-import {Clock, Crown, Check, ShieldAlert, SendHorizontal, Package, DollarSign, X, CalendarClock, ClipboardList, Square, ShoppingCartPlus } from "lucide-react";
+import "./ServiceN3.css"
+import {Clock, Crown, Check, ShieldAlert, SendHorizontal, Package, DollarSign, X, CalendarClock, ChevronLeft, ClipboardList, Square, ShoppingCartPlus } from "lucide-react";
+import React, { useState } from "react";
+import MakeOrder from "./MarketplacePOP";
 
-function ServiceNumber3() {
+function ServiceNumber3({ onAddToCart }) {
     /*const [showBox, setShowBox] = usestate(false);*/
+    const [isOpen, setIsOpen] = useState(false);
     return (
-        <div className="Services">
-            <p className="tinyMarketplace">Marketplace</p>
-            <h2 className="ST">Business Card + 2 Social Media Posts</h2> 
-            <span className="PriceN">$9.99</span>
-            <img src="public/Images/Service3.png" alt="BusinessCard+2SocialMediaPosts" className="ServiceImage" />
-            <p className="ServiceName">Business Card + 2 Social Media Posts</p>
-            <Clock className="time" size={24} />
-            <span className="weeks">3-7 Days</span>
-            <span className="rates"><span className="stars2">★★★★★ </span><span className="NumberOfRates2">(25)</span></span>
-            <p className="Tag">Business Card</p>
-            <p className="Tag">Social Media</p>
+        <div className="Servicesh">
+            <p className="tinyMarketplaceh">Marketplace</p>
+            <h2 className="STh">Business Card + 2 Social Media Posts</h2> 
+            <span className="PriceNh">$9.99</span>
+            <img src="public/Images/Service3.png" alt="BusinessCard+2SocialMediaPosts" className="ServiceImageh" />
+            <p className="ServiceNameh">Business Card + 2 Social Media Posts</p>
+            <Clock className="timeh" size={24} />
+            <span className="weeksh">3-7 Days</span>
+            <span className="ratesh"><span className="stars2">★★★★★ </span><span className="NumberOfRates2h">(25)</span></span>
+            <p className="Tagh">Business Card</p>
+            <p className="Tagh">Social Media</p>
+            <a href="./Marketplace"><ChevronLeft className="backh" size={24}/></a>
 
-            {/*<div>*/}
-            <button className="addToCart" /*onClick={() => setShowBox (!showBox)}*/>Add To Cart</button>
+            <button onClick={() => setIsOpen(true)} className="addToCarth">
+            Add To Cart
+            </button>
            {/* { showBox && (
                 <div className="AddToCart">
                     <h2>Hello</h2>
@@ -27,159 +32,94 @@ function ServiceNumber3() {
            )} */}
         {/*</div>*/}
 
-            <hr className="Divider"/> {/* Line */}
+            <hr className="Dividerh"/> {/* Line */}
 
-            <h2 className="Description">Description</h2>
-            <Check className="check"size={24} />
-            <p className="Descriptioni">Professional Business Card: A customized business card featuring
+            <h2 className="Descriptionh">Description</h2>
+            <Check className="checkh"size={24} />
+            <p className="Descriptionih">Professional Business Card: A customized business card featuring
              your logo, company name, contact details, and relevant business information, arranged in a
              refined layout that reflects your brand identity.</p>
-            <Check className="check" size={24} />
-            <p className="Descriptioni">Front and Back Layout Design: A coordinated two-sided card 
+            <Check className="checkh" size={24} />
+            <p className="Descriptionih">Front and Back Layout Design: A coordinated two-sided card 
             design that organizes essential information clearly while using the available space
              effectively for branding and contact details.</p>
-            <Check className="check" size={24} />
-            <p className="Descriptioni">Two Custom Social Media Graphics: Two professionally designed posts
+            <Check className="checkh" size={24} />
+            <p className="Descriptionih">Two Custom Social Media Graphics: Two professionally designed posts
              tailored to your brand, featuring suitable typography, imagery, promotional messaging,
               and platform-appropriate dimensions.</p>
-            <Check className="check" size={24} />
-            <p className="Descriptioni">Consistent Brand Styling: Matching colors, fonts, graphic 
+            <Check className="checkh" size={24} />
+            <p className="Descriptionih">Consistent Brand Styling: Matching colors, fonts, graphic 
             elements, and visual treatments across all three deliverables to create a unified appearance
              for online communication and in-person networking.</p>
 
-            <hr className="Divider"/> {/* Line */}
+            <hr className="DividerTwh"/> {/* Line */}
 
-            <ShieldAlert className="alert" size={24} />
-            <span className="Notice">Important Notice</span>
-            <p className="NoticeText">Lorem ipsum dolor sit amet, consectetur adipiscing elit,
+            <ShieldAlert className="alerth" size={24} />
+            <span className="Noticeh">Important Notice</span>
+            <p className="NoticeTexth">Lorem ipsum dolor sit amet, consectetur adipiscing elit,
             sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim
             veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
             consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum
             dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, 
             sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
 
-            <hr className="Divider" /> {/* Line */}
-            <p className="Description">Feedback</p>
+            <hr className="DividerTHh" /> {/* Line */}
+            <p className="DescriptionTh">Feedback</p>
 
-            <div className="allfeedback">
-                <div className="Feedback">
+            <div className="allfeedbackh">
+                <div className="Feedbackh">
                     
-                    <div className="SmallBlackSquare"/>
-                    <div className="SmallWhiteSquare"/>
-                    <p className="quotationMarksP1">"</p>
-                    <p className="feedbackText">My business card and social media posts looked
+                    <div className="SmallBlackSquareh"/>
+                    <div className="SmallWhiteSquareh"/>
+                    <p className="quotationMarksP1h">"</p>
+                    <p className="feedbackTexth">My business card and social media posts looked
                      coordinated and professional, giving my brand a much more consistent presentation.</p>
-                    <p className="quotationMarksP2">"</p>
-                    <img src="public/Images/Feedback1.jpg" alt="OliviaCarter" width="200" height="200" className="avatar"/>
-                    <p className="FeedbackWriter">Olivia Carter</p>
-                    <p className="FeedbackStars">★★★★★</p>
+                    <p className="quotationMarksP2h">"</p>
+                    <img src="public/Images/Feedback1.jpg" alt="OliviaCarter" width="200" height="200" className="avatarh"/>
+                    <p className="FeedbackWriterh">Olivia Carter</p>
+                    <p className="FeedbackStarsh">★★★★★</p>
 
                 </div>
 
-                <div className="Feedback">
+                <div className="Feedbackh">
                     
-                    <div className="SmallBlackSquare"/>
-                    <div className="SmallWhiteSquare"/>
-                    <p className="quotationMarksP1">"</p>
-                    <p className="feedbackText">The layouts were clean and well organized, and the 
+                    <div className="SmallBlackSquareh"/>
+                    <div className="SmallWhiteSquareh"/>
+                    <p className="quotationMarksP1h">"</p>
+                    <p className="feedbackTexth">The layouts were clean and well organized, and the 
                     designs reflected the style I wanted for my company.</p>
-                    <p className="quotationMarksP2">"</p>
-                    <img src="public/Images/Feedback2.jpg" alt="YusufIbrahim" width="200" height="200" className="avatar"/>
-                    <p className="FeedbackWriter">Yusuf Ibrahim</p>
-                    <p className="FeedbackStars">★★★★★</p>
+                    <p className="quotationMarksP2h">"</p>
+                    <img src="public/Images/Feedback2.jpg" alt="YusufIbrahim" width="200" height="200" className="avatarh"/>
+                    <p className="FeedbackWriterh">Yusuf Ibrahim</p>
+                    <p className="FeedbackStarsh">★★★★★</p>
 
                 </div>
 
-                <div className="Feedback">
+                <div className="Feedbackh">
                     
-                    <div className="SmallBlackSquare"/>
-                    <div className="SmallWhiteSquare"/>
-                    <p className="quotationMarksP1">"</p>
-                    <p className="feedbackText">The designs made it easy to maintain a recognizable visual 
+                    <div className="SmallBlackSquareh"/>
+                    <div className="SmallWhiteSquareh"/>
+                    <p className="quotationMarksP1h">"</p>
+                    <p className="feedbackTexth">The designs made it easy to maintain a recognizable visual 
                     identity between my printed materials and social media.</p>
-                    <p className="quotationMarksP2">"</p>
-                    <img src="public/Images/Feedback3.jpg" alt="SophiaBennett" width="200" height="200" className="avatar"/>
-                    <p className="FeedbackWriter">Sophia Bennett</p>
-                    <p className="FeedbackStars">★★★★☆</p>
+                    <p className="quotationMarksP2h">"</p>
+                    <img src="public/Images/Feedback3.jpg" alt="SophiaBennett" width="200" height="200" className="avatarh"/>
+                    <p className="FeedbackWriterh">Sophia Bennett</p>
+                    <p className="FeedbackStarsh">★★★★☆</p>
                     
                 </div>
             </div>
 
-            <input type="search" placeholder="| GIVE FEEDBACK HERE" className="typeF"/>
-            <span className="urate">☆☆☆☆☆</span>
-            <SendHorizontal className="send"size={24} />
+            <input type="search" placeholder="| GIVE FEEDBACK HERE" className="typeFh"/>
+            <span className="urateh">☆☆☆☆☆</span>
+            <SendHorizontal className="sendh"size={24} />
+            <MakeOrder
+                isOpen={isOpen}
+                closeMakeOrder={() => setIsOpen(false)}
+                onAddToCart={onAddToCart}
+            />
 
-            {/* Question: The following lines under div id="MakeOrder" are supposed to be the make order
-            or add to cart an item option, and we want it to pop when they click on the button 
-            ADD TO CART, but I am not sure if I have to make a whole new page for it or if there 
-            are lines within the same page to show this, because each item would need one of these 
-            that's different in contnet? */}
-
-            <div id="MakeOrder">
-
-                <div className="boxBackground"></div>
-                <X size={12} />
-                <h2 className="make order">Make Order</h2>
-                <Package size={24} />
-                <span className="orderName">The Golden package</span>
-                <br/>
-                <div className="lightLine"></div>
-                <DollarSign size={24} />
-                <span className="orderPrice">$499.99</span>
-                <br/>
-                <CalendarClock size={24} />
-                <span className="orderTime">3-5 weeks</span>
-                <div className="dividing line 1"></div>
-                <ClipboardList size={24} />
-                <span className="Order Items">Order Items</span>
-                <br/>
-                <Check size={24} />
-                <span className="ItemsOffered1">Professional Website with 2 integrations and 7 pages limit</span>
-                <br/>
-                <Check size={24} />
-                <span className="ItemsOffered2">Professional Website with 2 integrations and 7 pages limit</span>
-                <Check size={24} />
-                <span className="ItemsOffered3">Professional Website with 2 integrations and 7 pages limit</span>
-                <br/>
-                <Check size={24} />
-                <span className="ItemsOffered4">Professional Website with 2 integrations and 7 pages limit</span>
-                <br/>
-                <Check size={24} />
-                <span className="ItemsOffered5">Professional Website with 2 integrations and 7 pages limit</span>
-                <br/>
-                <Check size={24} />
-                <span className="ItemsOffered6">Professional Website with 2 integrations and 7 pages limit</span>
-                <br/>
-                <div className="dividingLine2"></div>
-                <p className="Coupon">Coupon Code</p>
-                <input type="search" placeholder="eg:businessHub2026" />
-                <button className="Redeem">Redeem</button>
-                <div className="dividingLine3"></div>
-                
-                <label>
-                    <input type="checkbox" />
-                    <span className="boldText">I agree </span> that Business Hub may have an agreed upon
-                percentage of equity in my company if I purchased a website with more functionalities and technology
-                </label>
-                <br/>
-                <label>
-                    <input type="checkbox" />
-                    <span className="boldText">I already </span> filled my company information form in 
-                business hub earlier (We CAN NOT provide you with the service unless you fill it first )
-                </label>
-                {/*<Square size={24} />
-                <span className="Agreement1"><span className="boldText">I agree </span> that Business Hub may have an agreed upon
-                percentage of equity in my company if I purchased a website with more functionalities and technology</span>
-                <Square size={24} />
-                <span className="Agreement2"><span className="boldText">I already </span> filled my company information form in 
-                business hub earlier (We CAN NOT provide you with the service unless you fill it first )</span>*/}
-                <button id="AddToCart">ADD TO CART <ShoppingCartPlus size={24} /> </button>
-                <button className="PriceButton">$499.99</button>
-
-
-
-
-            </div>
+    
         </div>
     );
 }

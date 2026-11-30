@@ -1,19 +1,30 @@
-import './Payment';
+import './Payment.css';
 import {ChevronLeft,ChevronDown, X, Earth, BuildingComplex } from "lucide-react"; 
 
-function Payment() {
+function Payment({ isOpen, closePayment }) {
     return (
         <div className="payment">
+
+            {isOpen && (
+                <div className="payment-overlay">
+                    <div className="payment-content">
+
+                        <button
+                            className="payment-close"
+                            onClick={closePayment}
+                        >
+                            <X size={30} />
+                        </button>
+
+
             <h2 id="PaymentTitle">Payment</h2>
-            <ChevronLeft size={12} />
-            <X size={12} />
 
             <div id="applePay">
-                <img src= "public/Images/Apple.png" alt="applePay" width="50" height="30" />
+                <img src= "public/Images/Apple.png" alt="applePay" width="50" height="31" className="apple"/>
             </div>
 
             <div id="googlePay">
-                <img src= "public/Images/Google.png" alt="googlePay" width="65" height="65" />
+                <img src= "public/Images/google.png" alt="googlePay" className="google"/>
             </div>
 
             <p id="PaymentInfo">Billing Information*</p>
@@ -28,46 +39,52 @@ function Payment() {
             {/* The next lines are a dropdown menu, however when it runs the selction area is too small so it doesn't 
             actually show the country names as choices */}
 
-            <label htmlFor="category">Country*</label>
-            <select id="category" >
-                <option value="Select an option" />
-                <option value="Egypt" />
-                <option value="Spain" />
-                <option value="England" />
-                <option value="United States" />
+            <label htmlFor="category" className="country">Country*</label>
+            <select className="categoryo" >
+                <option value="Select">Select an option</option>
+                <option value="Egypt">Egypt</option>
+                <option value="Spain">Spain</option>
+                <option value="England">England</option>
+                <option value="United States"> United States</option>
+                <option value="United States"> United States</option>
+
             </select>
 
             <br/>
 
-            <label htmlFor="category">City*</label>
-            <select id="category" >
-                <option value="Select an option" />
-                <option value="Union City" />
-                <option value="Los Angles" />
-                <option value="other city" />
-                <option value="other city" />
+            <label htmlFor="category" className="city">City*</label>
+            <select className="categoryt" >
+                <option value="Select">Select an option</option>
+                <option value="UnionCity">Union City</option>
+                <option value="LosAngles">Los Angles</option>
+                <option value="othercity"> Other City</option>
             </select>
 
             <p className="PhoneNumber">Phone Number*</p>
             <input className="phoneNumberB" type="text"  placeholder="| TYPE PHONE NUMBER HERE" />
-            <br/>
 
             <div className="PaymentCard">
                 <p className="codeNumber">Code Number*</p>
-                <input className="codeNunberB" type="text"  placeholder="0000 0000 0000 0000" />
-                <br/>
+                <input className="codeNumberB" type="text"  placeholder="0000 0000 0000 0000" />
                 <p className="ExpirationDate">ExpirationDate*</p>
-                <input className="ExpirationDate" type="date"  placeholder="0000 0000 0000 0000" />
+                <input className="ExpirationDateB" type="date"  placeholder="0000 0000 0000 0000" />
                 <p className="CVVcode">CVV Code*</p>
-                <input className="cvvCodeinput" type="text"  placeholder="***" />
-                <br/>
+                <input className="CVVCodeB" type="text"  placeholder="***" />
                 <p className="BillingAdress">Billing Adress*</p>
-                <input className="billingAdressInput" type="text"  placeholder="| TYPE BILLING ADRESS INPUT" />
+                <input className="BillingAdressB" type="text"  placeholder="| TYPE BILLING ADRESS INPUT" />
             </div>
             
             <br/>
-            <img src="public/Images/Visa.png" alt="Visa&MasterCard" width="170" height="50" />
+            <img src="public/Images/Visa.png" alt="Visa&MasterCard" width="170" height="50" className="visa"/>
+            <button className="PAypal">
+            <img src="public/Images/Paypal.png" alt="Paypal" width="170" height="50" className="Paypal"/>
+            </button>
+            <button className="Purchase">Purchase</button>
+            </div>
+            <p className="or">OR</p>
         </div>
+        )}
+    </div>
     );
 }
 
