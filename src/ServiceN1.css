@@ -39,7 +39,7 @@
    border-width:1.5px;
    border-radius: 10px;
    top:25px;
-    right:85px;
+    right:80px;
 }
 
 
@@ -50,8 +50,9 @@
    position: relative;
    font-family:'Poppins';
    text-align:left;
-   left:170px;
-   top:30px;
+   left:160px;
+   top:40px;
+   width:750px;
 }
 
 
@@ -67,7 +68,7 @@
    height:35px;
    position:relative;
    top:62px;
-    right:220px;
+    right:210px;
 }
 
 
@@ -78,7 +79,7 @@
    position:relative;
    font-family:'Inclusive Sans';
    top:53px;
-    right:210px;
+    right:200px;
 }
 
 
@@ -98,6 +99,7 @@
    font-family:'Inclusive Sans';
    left:202px;
     top:45px;
+    text-align: right;
 }
 
 
@@ -113,7 +115,7 @@
    font-size: small;
    font-family:'Inclusive Sans';
    left:155px;
-   top:60px;
+   top:65px;
 }
 
 
@@ -121,8 +123,8 @@
    color:#A87109;
    position:relative;
    width:18px;
-   top:33px;
-    right:190px;
+   top:28px;
+    right:175px;
 }
 
 
@@ -138,7 +140,7 @@
    position:relative;
    font-family:'Inclusive Sans';
    font-size:medium;
-   left:300px;
+   left:285px;
     top:30px;
 }
 
@@ -146,56 +148,49 @@
 .Divider {
    color:#DCD9D0;
    width:800px;
-   position:absolute;
+   position:relative;
    margin-top:20px;
    margin-bottom: 20px;
-   top:850px;
-   left:530px;
+   top:10px;
 }
 
 
 .DividerTw {
    color:#DCD9D0;
    width:800px;
-   position:absolute;
+   position:relative;
    margin-top:20px;
    margin-bottom: 20px;
-   bottom:-150px;
-   left:200px;
+   top:20px;
 }
 
 
 .DividerTH {
    color:#DCD9D0;
    width:800px;
-   position:absolute;
+   position:relative;
    margin-top:20px;
    margin-bottom: 20px;
-   bottom:-400px;
-   left:200px;
+   top:20px;
 }
 
 
 .Description {
    font-family: "Inclusive Sans";
    font-weight: 600;
-   position:absolute;
+   position:relative;
    font-size:30px;
    color:black;
-   bottom:260px;
-   top:880px;
-   right:850px;
 }
 
 
 .DescriptionT {
    font-family: "Inclusive Sans";
    font-weight: 600;
-   position:absolute;
+   position:relative;
    font-size:30px;
    color:black;
-   bottom:-420px;
-   right:500px;
+   top:20px;
 }
 
 
@@ -203,7 +198,7 @@
    color:#BC7C03;
    display:flex;
    align-items: center;
-   transform: translate(220px, 155px);
+   transform: translate(220px, 25px);
 }
 
 
@@ -212,7 +207,7 @@
    display:flex;
    align-items:flex-start;
    font-family: 'poppins', sans-serif;
-   transform: translate(270px, 125px);
+   transform: translate(270px, 0px);
    width:700px;
    text-align: left;
    margin-bottom:-15px;
@@ -225,8 +220,7 @@
    width:40px;
    height:40px;
    position: relative;
-   top:200px;
-   
+   top:20px;
 }
 
 
@@ -234,20 +228,22 @@
    color:#B41E21;
    font-weight: 550;
    font-size:30px;
-   position: absolute;
-   bottom:-170px;
-   right:400px;
+   position: relative;
+   top:10px;
+   right:-20px;
+   font-family: 'poppins';
 }
 
 
 .NoticeText {
    color:#B41E21;
    font-weight: 500;
-   position: absolute;
+   position: relative;
    width:750px;
    text-align: center;
-   bottom:-350px;
-   right:200px;
+   top:30px;
+   left:200px;
+   font-family: 'poppins';
 }
 
 
@@ -266,8 +262,9 @@
    width: 320px;
    height: 350px;
    flex-shrink: 0;
-   left:400px;
-   bottom:-1100px;
+   top:50px;
+   left:390px;
+
 }
 
 
@@ -370,9 +367,9 @@
    border-radius: 50px;
    width:650px;
    height:50px;
-   position:absolute;
-   bottom:-875px;
-   right:250px;
+   position:relative;
+   top:50px;
+   left:80px;
 }
 
 
@@ -384,22 +381,18 @@
 .urate {
    color:#A87109;
    font-size:x-large;
-   position:absolute;
-   right:130px;
-   bottom:66px;
-   bottom:-865px;
-   right:340px;
+   position:relative;
+   top:55px;
+   right:85px;
 }
 
 
 .send {
    color:#A87109;
-   position:absolute;
+   position:relative;
    right:30px;
    width:25px;
    height:25px;
-   bottom:50px;
-   right:80px;
    background-color: white;
    border-radius: 100%;
    padding:12px;
@@ -407,8 +400,8 @@
    border-style: solid;
    border-width:1.5px;
    border-radius: 50px;
-   bottom:-875px;
-   right:251px;
+   top:70px;
+   right:70px;
 }
 
 
@@ -420,9 +413,9 @@
    border-color:#BC7C03;
    border-style: solid;
    border-width:1.5px;
-   position:absolute;
-   left:210px;
-   top:140px;
+   position:relative;
+   bottom:640px;
+   right:325px;
 }
 
 

@@ -21,6 +21,7 @@
     height:800px;
     overflow-y: auto;
     padding:30px;
+    padding-left:90px;
     border-radius:15px;
     
 }
@@ -31,4 +32,432 @@
     position:absolute;
     right:10px;
     top:20px;
+}
+#PaymentTitle {
+    font-family: 'Momo Trust Display', sans-serif;
+    font-size: 45px;
+    position:relative;
+    font-weight: 50px;
+    Color: black;
+    right:15px;
+}
+#applePay {
+    background-color:#ffffff; 
+    border-color:#BC7C03; 
+    border-style: solid;
+    border-width:1.5px;
+    width:350px;
+    border-radius: 10px;
+    padding-top:7px;
+    position: relative;
+    left:150px;
+}
+
+#applePay:hover {
+    background-color:#d8a546; 
+    width:350px;
+    border-radius: 10px;
+    padding-top:7px;
+    position: relative;
+    left:150px;
+}
+
+#googlePay {
+    background-color:#ffffff; 
+    border-color:#BC7C03; 
+    border-style: solid;
+    border-width:1.5px;
+    width:350px;
+    border-radius: 10px;
+    position: relative;
+    top:10px;
+    left:150px;
+    padding-top:7px;
+}
+
+#googlePay:hover {
+    background-color:#d8a546; 
+    width:350px;
+    border-radius: 10px;
+    padding-top:7px;
+    position: relative;
+    left:150px;
+}
+
+.google {
+    width:60px;
+}
+
+#PaymentInfo {
+    font-family: 'poppins';
+    color:black;
+    font-weight:600;
+    font-size:25px;
+    position:relative;
+    top:30px;
+}
+
+.email{
+    color:black;
+    font-family: 'poppins';
+    font-size:20px;
+    font-weight: 500;
+    position:relative;
+    top:140px;
+    right:305px;
+}
+
+.emailB {
+    color:black;
+    background-color:#eec882; 
+    border-color:#BC7C03; 
+    border-style: solid;
+    border-width:1.5px;
+    width:635px;
+    height:40px;
+    border-radius: 5px;
+    padding:10px;
+    position:relative;
+    top:140px;
+    left:-20px;
+}
+
+.emailB::placeholder {
+    color:rgb(58, 58, 58);
+    background-color:#eec882; 
+    width:260px;
+    height:40px;
+    border-radius: 5px;
+}
+
+.firstname{
+    color:black;
+    font-family: 'poppins';
+    font-size:20px;
+    font-weight: 500;
+    position:relative;
+    top:-10px;
+    right:280px;
+}
+
+.firstNameB {
+    color:black;
+    background-color:#eec882; 
+    border-color:#BC7C03; 
+    border-style: solid;
+    border-width:1.5px;
+    width:300px;
+    height:40px;
+    border-radius: 5px;
+    padding:10px;
+    position:relative;
+    right:190px;
+    top:-10px;
+}
+
+.firstNameB::placeholder {
+    color:rgb(58, 58, 58);
+    background-color:#eec882; 
+    width:260px;
+    height:40px;
+    border-radius: 5px;
+}
+
+.lastName{
+    color:black;
+    font-family: 'poppins';
+    font-size:20px;
+    font-weight: 500;
+    position:relative;
+    top:-75px;
+    left:292px;
+    width:200px;
+}
+
+.lastNameB {
+    color:black;
+    background-color:#eec882; 
+    border-color:#BC7C03; 
+    border-style: solid;
+    border-width:1.5px;
+    width:300px;
+    height:40px;
+    border-radius: 5px;
+    padding:10px;
+    position:relative;
+    top:-73px;
+    left:145px;
+
+}
+
+.lastNameB::placeholder {
+    color:rgb(58, 58, 58);
+    background-color:#eec882; 
+    width:260px;
+    height:40px;
+    border-radius: 5px;
+}
+
+.country{
+    color:black;
+    font-family: 'poppins';
+    font-size:20px;
+    font-weight: 500;
+    position:relative;
+    right:140px;
+    top:20px;
+    width:200px;
+
+}
+
+.categoryo {
+    color:rgb(58, 58, 58);
+    background-color:#eec882; 
+    border-color:#BC7C03; 
+    border-style: solid;
+    border-width:1.5px;
+    width:300px;
+    height:40px;
+    border-radius: 5px;
+    padding:10px;
+    position:relative;
+    right:230px;
+    top:50px;
+}
+
+.city{
+    color:black;
+    font-family: 'poppins';
+    font-size:20px;
+    font-weight: 500;
+    position:relative;
+    width:200px;
+    left:180px;
+    bottom:20px;
+}
+
+.categoryt {
+    color:rgb(58, 58, 58);
+    background-color:#eec882; 
+    border-color:#BC7C03; 
+    border-style: solid;
+    border-width:1.5px;
+    width:300px;
+    height:40px;
+    border-radius: 5px;
+    padding:10px;
+    position:relative;
+    Left:120px;
+    top:10px;
+}
+.PhoneNumber{
+    color:black;
+    font-family: 'poppins';
+    font-size:20px;
+    font-weight: 500;
+    position:relative;
+    top:30px;
+    right:250px;
+}
+
+.phoneNumberB {
+    color:black;
+    background-color:#eec882; 
+    border-color:#BC7C03; 
+    border-style: solid;
+    border-width:1.5px;
+    width:605px;
+    height:17px;
+    border-radius: 5px;
+    padding:10px;
+    position:relative;
+    top:30px;
+    left:-20px;
+}
+
+.phoneNumberB::placeholder {
+    color:rgb(58, 58, 58);
+    background-color:#eec882; 
+    width:260px;
+    height:40px;
+    border-radius: 5px;
+}
+
+.PaymentCard {
+    background-color:#ffffff; 
+    border-color:#BC7C03; 
+    border-style: solid;
+    border-width:1.5px;
+    width:625px;
+    height:320px;
+    border-radius: 5px;
+    position: relative;
+    left:7px;
+    top:50px;
+}
+
+.codeNumber {
+    color:black;
+    font-family: 'poppins';
+    font-size:20px;
+    font-weight: 500;
+    position:relative;
+    top:55px;
+    right:187px;
+}
+
+.codeNumberB {
+    color:black;
+    background-color:#ffffff; 
+    border-color:#BC7C03; 
+    border-style: solid;
+    border-width:1.5px;
+    width:505px;
+    height:17px;
+    border-radius: 5px;
+    padding:10px;
+    position:relative;
+    top:55px;
+}
+
+.ExpirationDate {
+    color:black;
+    font-family: 'poppins';
+    font-size:20px;
+    font-weight: 500;
+    position:relative;
+    top:65px;
+    right:184px;
+}
+
+.ExpirationDateB {
+    color:rgb(58, 58, 58);
+    background-color:#ffffff; 
+    border-color:#BC7C03; 
+    border-style: solid;
+    border-width:1.5px;
+    width:205px;
+    height:17px;
+    border-radius: 5px;
+    padding:10px;
+    position:relative;
+    top:65px;
+    right:150px;
+}
+
+.CVVcode {
+    color:black;
+    font-family: 'poppins';
+    font-size:20px;
+    font-weight: 500;
+    position:relative;
+    left:305px;
+    width:200px;
+}
+
+.CVVCodeB {
+    color:rgb(58, 58, 58);
+    background-color:#ffffff; 
+    border-color:#BC7C03; 
+    border-style: solid;
+    border-width:1.5px;
+    width:205px;
+    height:17px;
+    border-radius: 5px;
+    padding:10px;
+    position:relative;
+    left:150px;
+}
+
+.BillingAdress {
+    color:black;
+    font-family: 'poppins';
+    font-size:20px;
+    font-weight: 500;
+    position:relative;
+    top:15px;
+    right:187px;
+}
+
+.BillingAdressB {
+    color:black;
+    background-color:#ffffff; 
+    border-color:#BC7C03; 
+    border-style: solid;
+    border-width:1.5px;
+    width:505px;
+    height:17px;
+    border-radius: 5px;
+    padding:10px;
+    position:relative;
+    top:15px;
+}
+
+.visa {
+    position:relative;
+    width:150px;
+    height:40px;
+    bottom:285px;
+    left:190px;
+}
+
+.Paypal {
+    position:relative;
+    width:240px;
+    height:200px;
+    bottom:85px;
+}
+
+.PAypal {
+    position:relative;
+    width:250px;
+    height:200px;
+    background-color:#ffffff;
+    border-radius: 10px;
+    width:628px;
+    left:-22px;
+    height:55px;
+    border-color:#BC7C03; 
+    border-style: solid;
+    border-width:1.5px;
+}
+
+.PAypal:hover {
+    position:relative;
+    width:250px;
+    height:200px;
+    background-color:#eec882;
+    border-radius: 10px;
+    width:628px;
+    left:-22px;
+    height:55px;
+    border-color:#BC7C03; 
+    border-style: solid;
+    border-width:1.5px;
+}
+
+.Purchase {
+    background-color:#eec882;
+    border-radius: 10px;
+    border-color:#BC7C03; 
+    border-style: solid;
+    border-width:1.5px;
+    font-family:'poppins';
+    font-weight: 600;
+    color:#885903;
+    width:250px;
+    padding:10px;
+    position: relative;
+    bottom:150px;
+    right:20px;
+}
+
+.or {
+    color:rgb(58, 58, 58);
+    font-family: 'poppins';
+    font-size:20px;
+    position:relative;
+    right:410px;
+    font-weight: 600;
+    top:103px;
 }
