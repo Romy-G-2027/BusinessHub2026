@@ -1,4 +1,4 @@
-import "./ServiceN7.css"
+import "./ServiceN1.css"
 import {Clock, Crown, Check, ShieldAlert, SendHorizontal, Package, DollarSign, X, CalendarClock, ChevronLeft, ClipboardList, Square, ShoppingCartPlus } from "lucide-react";
 import React, { useState } from "react";
 import MakeOrder from "./MarketplacePOP";
@@ -7,21 +7,21 @@ function ServiceNumber7({ onAddToCart }) {
     /*const [showBox, setShowBox] = usestate(false);*/
     const [isOpen, setIsOpen] = useState(false);
     return (
-        <div className="Servicesv">
-            <p className="tinyMarketplacev">Marketplace</p>
-            <h2 className="STv">From Scratch to Pro Package</h2> 
-            <span className="PriceNv">$19.99</span>
-            <img src="public/Images/Service7.png" alt="FromScratchtoProPackage" className="ServiceImagev" />
-            <p className="ServiceNamev">From Scratch to Pro Package</p>
-            <Clock className="timev" size={24} />
-            <span className="weeksv">1 Day</span>
-            <span className="ratesv"><span className="stars2v">★★★★★ </span><span className="NumberOfRates2v">(25)</span></span>
-            <p className="Tagv">Courses</p>
-            <p className="Tagv">Educational</p>
+        <div className="Services">
+            <p className="tinyMarketplace">Marketplace</p>
+            <h2 className="ST">From Scratch to Pro Package</h2> 
+            <span className="PriceN">$19.99</span>
+            <img src="public/Images/Service7.png" alt="FromScratchtoProPackage" className="ServiceImage" />
+            <p className="ServiceName">From Scratch to Pro Package</p>
+            <Clock className="time" size={24} />
+            <span className="weeks">1 Day</span>
+            <span className="rates"><span className="stars2">★★★★★ </span><span className="NumberOfRates2">(25)</span></span>
+            <p className="Tag">Courses</p>
+            <p className="Tag">Educational</p>
 
-            <a href="./Marketplace"><ChevronLeft className="backv" size={24}/></a>
+            <a href="./Marketplace"><ChevronLeft className="back" size={24}/></a>
 
-            <button onClick={() => setIsOpen(true)} className="addToCartv">
+            <button onClick={() => setIsOpen(true)} className="addToCart">
                Add To Cart
             </button>
            {/* { showBox && (
@@ -33,83 +33,83 @@ function ServiceNumber7({ onAddToCart }) {
            )} */}
         {/*</div>*/}
 
-            <hr className="Dividerv"/> {/* Line */}
+            <hr className="Divider"/> {/* Line */}
 
-            <h2 className="Descriptionv">Description</h2>
-            <Check className="checkv"size={24} />
-            <p className="Descriptioniv">Complete Brand Identity: A custom logo, brand colors, typography, and visual elements
+            <h2 className="Description">Description</h2>
+            <Check className="check"size={24} />
+            <p className="Descriptioni">Complete Brand Identity: A custom logo, brand colors, typography, and visual elements
              designed to establish a recognizable and professional business identity.</p>
-            <Check className="checkv" size={24} />
-            <p className="Descriptioniv">Professional Business Stationery: Customized business card and stationery 
+            <Check className="check" size={24} />
+            <p className="Descriptioni">Professional Business Stationery: Customized business card and stationery 
             designs that reflect your brand and maintain consistency across business communications.</p>
-            <Check className="checkv" size={24} />
-            <p className="Descriptioniv">Branded Digital Content: Custom social media graphics and promotional visuals designed 
+            <Check className="check" size={24} />
+            <p className="Descriptioni">Branded Digital Content: Custom social media graphics and promotional visuals designed 
             to showcase your services and maintain a consistent online presence.</p>
-            <Check className="checkv" size={24} />
-            <p className="Descriptioniv">Integrated Marketing Materials: A coordinated collection of branding and 
+            <Check className="check" size={24} />
+            <p className="Descriptioni">Integrated Marketing Materials: A coordinated collection of branding and 
             promotional designs that create a polished visual presentation across print and digital platforms.</p>
 
-            <hr className="DividerTwv"/> {/* Line */}
+            <hr className="DividerTw"/> {/* Line */}
 
-            <ShieldAlert className="alertv" size={24} />
-            <span className="Noticev">Important Notice</span>
-            <p className="NoticeTextv">Lorem ipsum dolor sit amet, consectetur adipiscing elit,
+            <ShieldAlert className="alert" size={24} />
+            <span className="Notice">Important Notice</span>
+            <p className="NoticeText">Lorem ipsum dolor sit amet, consectetur adipiscing elit,
             sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim
             veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
             consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum
             dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, 
             sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
 
-            <hr className="DividerTHv" /> {/* Line */}
-            <p className="DescriptionTv">Feedback</p>
+            <hr className="DividerTH" /> {/* Line */}
+            <p className="DescriptionT">Feedback</p>
 
-            <div className="allfeedbackv">
-                <div className="Feedbackv">
+            <div className="allfeedback">
+                <div className="Feedback">
                     
-                    <div className="SmallBlackSquarev"/>
-                    <div className="SmallWhiteSquarev"/>
-                    <p className="quotationMarksP1v">"</p>
-                    <p className="feedbackTextv">The package brought our branding together beautifully and 
+                    <div className="SmallBlackSquare"/>
+                    <div className="SmallWhiteSquare"/>
+                    <p className="quotationMarksP1">"</p>
+                    <p className="feedbackText">The package brought our branding together beautifully and 
                     gave our business a professional appearance. Everything felt consistent and carefully designed.</p>
-                    <p className="quotationMarksP2v">"</p>
-                    <img src="public/Images/Feedback1.jpg" alt="DanielFoster" width="200" height="200" className="avatarv"/>
-                    <p className="FeedbackWriterv">Daniel Foster</p>
-                    <p className="FeedbackStarsv">★★★★★</p>
+                    <p className="quotationMarksP2">"</p>
+                    <img src="public/Images/Feedback1.jpg" alt="DanielFoster" width="200" height="200" className="avatar"/>
+                    <p className="FeedbackWriter">Daniel Foster</p>
+                    <p className="FeedbackStars">★★★★★</p>
 
                 </div>
 
-                <div className="Feedbackv">
+                <div className="Feedback">
                     
-                    <div className="SmallBlackSquarev"/>
-                    <div className="SmallWhiteSquarev"/>
-                    <p className="quotationMarksP1v">"</p>
-                    <p className="feedbackTextv">I loved how every design worked together to create a cohesive brand
+                    <div className="SmallBlackSquare"/>
+                    <div className="SmallWhiteSquare"/>
+                    <p className="quotationMarksP1">"</p>
+                    <p className="feedbackText">I loved how every design worked together to create a cohesive brand
                      identity. The materials gave our company a polished presentation.</p>
-                    <p className="quotationMarksP2v">"</p>
-                    <img src="public/Images/Feedback2.jpg" alt="MayaThompson" width="200" height="200" className="avatarv"/>
-                    <p className="FeedbackWriterv">Maya Thompson</p>
-                    <p className="FeedbackStarsv">★★★★★</p>
+                    <p className="quotationMarksP2">"</p>
+                    <img src="public/Images/Feedback2.jpg" alt="MayaThompson" width="200" height="200" className="avatar"/>
+                    <p className="FeedbackWriter">Maya Thompson</p>
+                    <p className="FeedbackStars">★★★★★</p>
 
                 </div>
 
-                <div className="Feedbackv">
+                <div className="Feedback">
                     
-                    <div className="SmallBlackSquarev"/>
-                    <div className="SmallWhiteSquarev"/>
-                    <p className="quotationMarksP1v">"</p>
-                    <p className="feedbackTextv">The designs were clean, professional, and consistent across all materials. 
+                    <div className="SmallBlackSquare"/>
+                    <div className="SmallWhiteSquare"/>
+                    <p className="quotationMarksP1">"</p>
+                    <p className="feedbackText">The designs were clean, professional, and consistent across all materials. 
                     I appreciated the attention to detail and overall quality.</p>
-                    <p className="quotationMarksP2v">"</p>
-                    <img src="public/Images/Feedback3.jpg" alt="AdamRichardson" width="200" height="200" className="avatarv"/>
-                    <p className="FeedbackWriterv">Adam Richardson</p>
-                    <p className="FeedbackStarsv">★★★★☆</p>
+                    <p className="quotationMarksP2">"</p>
+                    <img src="public/Images/Feedback3.jpg" alt="AdamRichardson" width="200" height="200" className="avatar"/>
+                    <p className="FeedbackWriter">Adam Richardson</p>
+                    <p className="FeedbackStars">★★★★☆</p>
                     
                 </div>
             </div>
 
-            <input type="search" placeholder="| GIVE FEEDBACK HERE" className="typeFv"/>
-            <span className="uratev">☆☆☆☆☆</span>
-            <SendHorizontal className="sendv"size={24} />
+            <input type="search" placeholder="| GIVE FEEDBACK HERE" className="typeF"/>
+            <span className="urate">☆☆☆☆☆</span>
+            <SendHorizontal className="send"size={24} />
             <MakeOrder
                 isOpen={isOpen}
                 closeMakeOrder={() => setIsOpen(false)}

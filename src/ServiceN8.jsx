@@ -1,4 +1,4 @@
-import "./ServiceN8.css"
+import "./ServiceN1.css"
 import {Clock, Crown, Check, ShieldAlert, SendHorizontal, Package, DollarSign, X, CalendarClock, ChevronLeft, ClipboardList, Square, ShoppingCartPlus } from "lucide-react";
 import React, { useState } from "react";
 import MakeOrder from "./MarketplacePOP";
@@ -7,21 +7,21 @@ function ServiceNumber8({ onAddToCart }) {
     /*const [showBox, setShowBox] = usestate(false);*/
     const [isOpen, setIsOpen] = useState(false);
     return (
-        <div className="Servicese">
-            <p className="tinyMarketplacee">Marketplace</p>
-            <h2 className="STe">How to manage my company</h2> 
-            <span className="PriceNe">$14.99</span>
-            <img src="public/Images/Service8.png" alt="FromScratchtoProPackage" className="ServiceImagee" />
-            <p className="ServiceNamee">How to manage my company</p>
-            <Clock className="timee" size={24} />
-            <span className="weekse">1 Day</span>
-            <span className="ratese"><span className="stars2e">★★★★★ </span><span className="NumberOfRates2e">(25)</span></span>
-            <p className="Tage">Courses</p>
-            <p className="Tage">Educational</p>
+        <div className="Services">
+            <p className="tinyMarketplace">Marketplace</p>
+            <h2 className="ST">How to manage my company</h2> 
+            <span className="PriceN">$14.99</span>
+            <img src="public/Images/Service8.png" alt="FromScratchtoProPackage" className="ServiceImage" />
+            <p className="ServiceName">From Scratch to Pro Package</p>
+            <Clock className="time" size={24} />
+            <span className="weeks">1 Day</span>
+            <span className="rates"><span className="stars2">★★★★★ </span><span className="NumberOfRates2">(25)</span></span>
+            <p className="Tag">Courses</p>
+            <p className="Tag">Educational</p>
 
-            <a href="./Marketplace"><ChevronLeft className="backe" size={24}/></a>
+            <a href="./Marketplace"><ChevronLeft className="back" size={24}/></a>
 
-            <button onClick={() => setIsOpen(true)} className="addToCarte">
+            <button onClick={() => setIsOpen(true)} className="addToCart">
                Add To Cart
             </button>
            {/* { showBox && (
@@ -33,83 +33,83 @@ function ServiceNumber8({ onAddToCart }) {
            )} */}
         {/*</div>*/}
 
-            <hr className="Dividere"/> {/* Line */}
+            <hr className="Divider"/> {/* Line */}
 
-            <h2 className="Descriptione">Description</h2>
-            <Check className="checke"size={24} />
-            <p className="Descriptionie">Business Planning and Organization: Practical guidance on goal setting,
+            <h2 className="Description">Description</h2>
+            <Check className="check"size={24} />
+            <p className="Descriptioni">Business Planning and Organization: Practical guidance on goal setting,
              task prioritization, business planning, and organizing daily responsibilities to manage your company effectively.</p>
-            <Check className="checke" size={24} />
-            <p className="Descriptionie">Daily Operations Management: Strategies for creating workflows,
+            <Check className="check" size={24} />
+            <p className="Descriptioni">Daily Operations Management: Strategies for creating workflows,
              coordinating responsibilities, organizing business processes, and managing routine company activities.</p>
-            <Check className="checke" size={24} />
-            <p className="Descriptionie">Business Decision-Making: Educational guidance on problem-solving,
+            <Check className="check" size={24} />
+            <p className="Descriptioni">Business Decision-Making: Educational guidance on problem-solving,
              resource allocation, evaluating opportunities, and making informed business management decisions.</p>
-            <Check className="checke" size={24} />
-            <p className="Descriptionie">Performance and Growth Planning: Frameworks for reviewing business goals,
+            <Check className="check" size={24} />
+            <p className="Descriptioni">Performance and Growth Planning: Frameworks for reviewing business goals,
              monitoring performance, identifying challenges, and planning future business improvements.</p>
 
-            <hr className="DividerTwe"/> {/* Line */}
+            <hr className="DividerTw"/> {/* Line */}
 
-            <ShieldAlert className="alerte" size={24} />
-            <span className="Noticee">Important Notice</span>
-            <p className="NoticeTexte">Lorem ipsum dolor sit amet, consectetur adipiscing elit,
+            <ShieldAlert className="alert" size={24} />
+            <span className="Notice">Important Notice</span>
+            <p className="NoticeText">Lorem ipsum dolor sit amet, consectetur adipiscing elit,
             sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim
             veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
             consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum
             dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, 
             sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
 
-            <hr className="DividerTHe" /> {/* Line */}
-            <p className="DescriptionTe">Feedback</p>
+            <hr className="DividerTH" /> {/* Line */}
+            <p className="DescriptionT">Feedback</p>
 
-            <div className="allfeedbacke">
-                <div className="Feedbacke">
+            <div className="allfeedback">
+                <div className="Feedback">
                     
-                    <div className="SmallBlackSquaree"/>
-                    <div className="SmallWhiteSquaree"/>
-                    <p className="quotationMarksP1e">"</p>
-                    <p className="feedbackTexte">The material explained business management clearly,
+                    <div className="SmallBlackSquare"/>
+                    <div className="SmallWhiteSquare"/>
+                    <p className="quotationMarksP1">"</p>
+                    <p className="feedbackText">The material explained business management clearly,
                      making the topics easier to understand. I found the planning guidance especially useful.</p>
-                    <p className="quotationMarksP2e">"</p>
-                    <img src="public/Images/Feedback1.jpg" alt="JamesMitchell" width="200" height="200" className="avatare"/>
-                    <p className="FeedbackWritere">James Mitchell</p>
-                    <p className="FeedbackStarse">★★★★★</p>
+                    <p className="quotationMarksP2">"</p>
+                    <img src="public/Images/Feedback1.jpg" alt="JamesMitchell" width="200" height="200" className="avatar"/>
+                    <p className="FeedbackWriter">James Mitchell</p>
+                    <p className="FeedbackStars">★★★★★</p>
 
                 </div>
 
-                <div className="Feedbacke">
+                <div className="Feedback">
                     
-                    <div className="SmallBlackSquaree"/>
-                    <div className="SmallWhiteSquaree"/>
-                    <p className="quotationMarksP1e">"</p>
-                    <p className="feedbackTexte">The topics were well organized and provided helpful 
+                    <div className="SmallBlackSquare"/>
+                    <div className="SmallWhiteSquare"/>
+                    <p className="quotationMarksP1">"</p>
+                    <p className="feedbackText">The topics were well organized and provided helpful 
                     insights into managing business operations. The material made concepts easier to follow.</p>
-                    <p className="quotationMarksP2e">"</p>
-                    <img src="public/Images/Feedback2.jpg" alt="SophiaWilliams" width="200" height="200" className="avatare"/>
-                    <p className="FeedbackWritere">Sophia Williams</p>
-                    <p className="FeedbackStarse">★★★★★</p>
+                    <p className="quotationMarksP2">"</p>
+                    <img src="public/Images/Feedback2.jpg" alt="SophiaWilliams" width="200" height="200" className="avatar"/>
+                    <p className="FeedbackWriter">Sophia Williams</p>
+                    <p className="FeedbackStars">★★★★★</p>
 
                 </div>
 
-                <div className="Feedbacke">
+                <div className="Feedback">
                     
-                    <div className="SmallBlackSquaree"/>
-                    <div className="SmallWhiteSquaree"/>
-                    <p className="quotationMarksP1e">"</p>
-                    <p className="feedbackTexte">The resources offered a useful approach to organizing business
+                    <div className="SmallBlackSquare"/>
+                    <div className="SmallWhiteSquare"/>
+                    <p className="quotationMarksP1">"</p>
+                    <p className="feedbackText">The resources offered a useful approach to organizing business
                      activities and decisions. I appreciated the simple, professional presentation.</p>
-                    <p className="quotationMarksP2e">"</p>
-                    <img src="public/Images/Feedback3.jpg" alt="OmarBennett" width="200" height="200" className="avatare"/>
-                    <p className="FeedbackWritere">Omar Bennett</p>
-                    <p className="FeedbackStarse">★★★★☆</p>
+                    <p className="quotationMarksP2">"</p>
+                    <img src="public/Images/Feedback3.jpg" alt="OmarBennett" width="200" height="200" className="avatar"/>
+                    <p className="FeedbackWriter">Omar Bennett</p>
+                    <p className="FeedbackStars">★★★★☆</p>
                     
                 </div>
             </div>
 
-            <input type="search" placeholder="| GIVE FEEDBACK HERE" className="typeFe"/>
-            <span className="uratee">☆☆☆☆☆</span>
-            <SendHorizontal className="sende"size={24} />
+            <input type="search" placeholder="| GIVE FEEDBACK HERE" className="typeF"/>
+            <span className="urate">☆☆☆☆☆</span>
+            <SendHorizontal className="send"size={24} />
             <MakeOrder
                 isOpen={isOpen}
                 closeMakeOrder={() => setIsOpen(false)}
