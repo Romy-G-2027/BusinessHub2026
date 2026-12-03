@@ -69,7 +69,7 @@ function InvestNow() {
 
           <input
             className="invest-amount-input"
-            type="number"
+            type="text"
             min="1"
             placeholder="| UPLOAD HERE"
             required

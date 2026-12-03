@@ -71,6 +71,8 @@ function App() {
                 <Route path="/ServiceN8" element={<ServiceNumber8 onAddToCart={handleAddToCart}/>} />
                 <Route path="/ServiceN9" element={<ServiceNumber9 onAddToCart={handleAddToCart}/>} />
 
+
+                <Route path="/InvestNow" element={<InvestNow />} />
                 <Route path="/InvestAgreement" element={<InvestAgreement />} />
                 <Route path="/CompForm" element={<CompForm />} />
                 <Route path="/InvestForm" element={<InvestForm />} />
