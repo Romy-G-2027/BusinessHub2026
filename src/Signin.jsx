@@ -1,72 +1,90 @@
+import {Link, useNavigate} from "react-router-dom";
 import "./Signin.css"
 
+
+
 function Signin () {
-    return(
-        <div className="Signin" id="Signin">
+    const navigate = useNavigate();
+   return(
+       <div className="Signin" id="Signin">
 
-            <div className="leftColumn">
-                <img id="BHLogo"src="/public/images/Logo1.png" alt="BH Logo"></img>
-            </div>
 
-            <div className="rigthColumn">
-                <div>
-                    <h2>Sign Up</h2>
-                </div>
-                <div>
+           <div className="leftColumn">
+               <img id="BHLogo"src="/images/Logo1.png" alt="BH Logo"></img>
+           </div>
 
-                    <div>
-                        <form className="naming">
-                            <div id="name">
-                                <p><label htmlfor="Name">Name</label></p>
-                                <input type="Name" className="inputBox"/>
+
+           <div className="rigthColumn">
+               <div>
+                   <h2>Sign Up</h2>
+               </div>
+               <div>
+
+                    <form onSubmit={(e) => {e.preventDefault(); navigate("/");}}>
+                            <div>
+                                <div className="naming">
+                                    <div id="firstNameContainer">
+                                        <p className="inpLabel"><label htmlfor="firstName">Name</label></p>
+                                        <input id="firstName" type="text" className="inputBox" required/>
+                                    </div>
+
+
+                                    <div id="lastNameContainer">
+                                        <p className="inpLabel"><label htmlfor="lastName">Last Name</label></p>
+                                        <input id="lastName" type="text" className="inputBox" required/>
+                                    </div>
+                                </div>
                             </div>
 
-                            <div id="lastName">
-                                <p><label htmlfor="Last Name">Last Name</label></p>
-                                <input type="Last Name" className="inputBox"/>
+
+                            <div>
+                                <p className="inpLabelC2"><label htmlfor="Email">Email Address</label></p>
+                                <input id="Email"type="email" className="inputBox" required/>
+                            </div>
+
+
+                            <div>
+                                <p className="inpLabelC2"><label htmlfor="password">Password</label></p>
+                                <input id="password" type="password" className="inputBox" required/>
+                            </div>
+
+
+                            <div>
+                                <p className="inpLabelC2"><label htmlfor="repeat-password">Repeat Password</label></p>
+                                <input id="repeat-passwor" type="password" className="inputBox" required/>
+                            </div>
+
+
+
+
+                            <div>
+                                <button type="button" className="googleButton" onClick={() => navigate("/")}>continue with google </button>
+                            </div>
+
+
+                            <div>
+                                <button type="submit"> Sign Up </button>
                             </div>
                         </form>
-                    </div>
+                        
 
-                    <div>
-                        <p><label htmlfor="Email">Email Address</label></p>
-                        <input type="Email" className="inputBox"/>
-                    </div>
-
-                    <div>
-                        <p><label htmlfor="password">Password</label></p>
-                        <input type="Password" className="inputBox"/>
-                    </div>
-
-                    <div>
-                        <p><label htmlfor="repeat-password">Repeat Password</label></p>
-                        <input type="password" className="inputBox"/>
-                    </div>
-
-
-                    <div>
-                        <button className="googleButton">continue with google </button>
-                    </div>
-
-                    <div>
-                        <button> Sign Up </button>
-                    </div>
 
                     
                     <div id="linksDiv">
-                        <div id="linkToSigUp"> Already Have and Account.
-                            <a href="https://businesshub2026-ffbk-2jb2xh9r--5173--e1edbc98.local-corp.webcontainer.io/Login"> Log Up </a>
+                        <div id="linkToSigUp"> Already Have and Account {""}
+                            <Link to="/Login"> Log In </Link>
                         </div>
                         
                         <div>
-                            <a href="https://businesshub2026-ffbk-2jb2xh9r--5173--e1edbc98.local-corp.webcontainer.io/Forgotpassword">forgot pasword</a>
+                            <Link to="/Forgotpassword">forgot pasword</Link>
                         </div>
-                   </div>
+                    </div>
 
-                </div>
-            </div>
-        </div>
-    );
+
+               </div>
+           </div>
+       </div>
+   );
 }
 
 export default Signin;

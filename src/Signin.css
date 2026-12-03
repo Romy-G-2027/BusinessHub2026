@@ -10,15 +10,17 @@
 }
 
 #BHLogo {
-    max-height: 210px;
-    max-width: 300;
-    height: 331px;
-    width: 470px;
- }
+   max-height: 210px;
+   max-width: 300px;
+   height: 331px;
+   width: 470px;
+}
 
 
-h2 {
-    color: black  ;
+
+
+.Signin h2 {
+   color: black  ;
 }
 
 .naming {
@@ -26,22 +28,27 @@ h2 {
     grid-template-columns: 1fr 1fr;
 }
 .Signin .naming .inputBox{
-    width: 200px;
+   width: 200px;
+   font-size: 12px;
+   padding-left: 5px;
 }
 
-#name {
-    justify-self: end;
-    margin-right: 5px;
+
+#firstNameContainer {
+   justify-self: end;
+   margin-right: 5px;
+
 
 }
-#lastName {
-    justify-self: start;
-    margin-left: 5px;
+#lastNameContainer {
+   justify-self: start;
+   margin-left: 5px;
 }
 
-.rigthcolumn {
-    margin-right: 300px;
-    justify-content: center;
+
+.rigthColumn {
+   margin-top: 50px;
+   justify-content: center;
 }
 .Signin .inputBox {
     border: none;
@@ -57,10 +64,24 @@ h2 {
     margin-top: 15px ;
 }
 .Signin .googleButton {
-    background-color: #FFFBEB;
-    border-radius: 50px;
-    font-weight: 300;
-    color: #BC7C03;
-    border: 0.5px solid #BC7C03;
+   background-color: #FFFBEB;
+   border-radius: 50px;
+   font-weight: 300;
+   color: #BC7C03;
+   border: 0.5px solid #BC7C03;
 
+
+}
+
+.Signin .inpLabel {
+   text-align: left;
+}
+.Signin .inpLabelC2 {
+    text-align: left;
+    padding-left: 0;
+}
+
+.Signin form {
+   width: 410px;
+   margin: 0 auto;
 }
