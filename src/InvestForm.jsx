@@ -3,8 +3,16 @@ import "./InvestForm.css";
 import { SendHorizontal } from "lucide-react";
 import Popup from "./Popup";
 
-function InvestForm() {
+function InvestForm({ onSubmitSuccess }) {
     const [isPopupOpen, setIsPopupOpen] = useState(false);
+
+    const handleSubmit = (e) => {
+        e.preventDefault();
+
+        if (onSubmitSuccess) {
+            onSubmitSuccess();
+        }
+    };
 
     return (
         <main className="investment-page">
@@ -24,7 +32,7 @@ function InvestForm() {
 
             <form
                 className="investment-form"
-                onSubmit={(e) => e.preventDefault()}
+                onSubmit={handleSubmit}
             >
 
                 <div className="investment-row">
@@ -35,7 +43,7 @@ function InvestForm() {
 
                         <input
                             className="investment-input"
-                            type="number"
+                            type="text"
                             placeholder="| TYPE TEXT HERE"
                             min="1"
                             required
@@ -64,7 +72,7 @@ function InvestForm() {
 
                         <input
                             className="investment-input"
-                            type="number"
+                            type="text"
                             placeholder="| TYPE TEXT HERE"
                             min="0.01"
                             max="100"
