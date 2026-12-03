@@ -1,4 +1,4 @@
-import "./ServiceN9.css"
+import "./ServiceN1.css"
 import {Clock, Crown, Check, ShieldAlert, SendHorizontal, Package, DollarSign, X, CalendarClock, ChevronLeft, ClipboardList, Square, ShoppingCartPlus } from "lucide-react";
 import React, { useState } from "react";
 import MakeOrder from "./MarketplacePOP";
@@ -7,21 +7,21 @@ function ServiceNumber9({ onAddToCart }) {
     /*const [showBox, setShowBox] = usestate(false);*/
     const [isOpen, setIsOpen] = useState(false);
     return (
-        <div className="Servicesn">
-            <p className="tinyMarketplacen">Marketplace</p>
-            <h2 className="STn">Access & acceptance for investments </h2> 
-            <span className="PriceNn">$14.99</span>
-            <img src="public/Images/Service9.png" alt="access&acceptanceforinvestments " className="ServiceImagen" />
-            <p className="ServiceNamen">Access & acceptance for investments </p>
-            <Clock className="timen" size={24} />
-            <span className="weeksn">1 Day</span>
-            <span className="ratesn"><span className="stars2n">★★★★★ </span><span className="NumberOfRates2n">(25)</span></span>
-            <p className="Tagn">Courses</p>
-            <p className="Tagn">Educational</p>
+        <div className="Services">
+            <p className="tinyMarketplace">Marketplace</p>
+            <h2 className="ST">Access & acceptance for investments </h2> 
+            <span className="PriceN">$14.99</span>
+            <img src="public/Images/Service9.png" alt="access&acceptanceforinvestments " className="ServiceImage" />
+            <p className="ServiceName">From Scratch to Pro Package</p>
+            <Clock className="time" size={24} />
+            <span className="weeks">1 Day</span>
+            <span className="rates"><span className="stars2">★★★★★ </span><span className="NumberOfRates2">(25)</span></span>
+            <p className="Tag">Courses</p>
+            <p className="Tag">Educational</p>
 
-            <a href="./Marketplace"><ChevronLeft className="backn" size={24}/></a>
+            <a href="./Marketplace"><ChevronLeft className="back" size={24}/></a>
 
-            <button onClick={() => setIsOpen(true)} className="addToCartn">
+            <button onClick={() => setIsOpen(true)} className="addToCart">
                Add To Cart
             </button>
            {/* { showBox && (
@@ -33,83 +33,83 @@ function ServiceNumber9({ onAddToCart }) {
            )} */}
         {/*</div>*/}
 
-            <hr className="Dividern"/> {/* Line */}
+            <hr className="Divider"/> {/* Line */}
 
-            <h2 className="Descriptionn">Description</h2>
-            <Check className="checkn"size={24} />
-            <p className="Descriptionin">Investor Pitch Deck Design: A professional presentation 
+            <h2 className="Description">Description</h2>
+            <Check className="check"size={24} />
+            <p className="Descriptioni">Investor Pitch Deck Design: A professional presentation 
             outlining your business concept, value proposition, target market, business model, and growth strategy.</p>
             <Check className="check" size={24} />
-            <p className="Descriptionin">Company Profile Presentation: A branded company overview highlighting 
+            <p className="Descriptioni">Company Profile Presentation: A branded company overview highlighting 
             your mission, services, market positioning, business objectives, and essential company information.</p>
-            <Check className="checkn" size={24} />
-            <p className="Descriptionin">Investment Proposal Materials: Professionally formatted documents
+            <Check className="check" size={24} />
+            <p className="Descriptioni">Investment Proposal Materials: Professionally formatted documents
              presenting the funding opportunity, intended use of funds, business milestones, and proposed investment terms.</p>
-            <Check className="checkn" size={24} />
-            <p className="Descriptionin">Financial Visualizations: Clear charts, graphs, and supporting graphics that
+            <Check className="check" size={24} />
+            <p className="Descriptioni">Financial Visualizations: Clear charts, graphs, and supporting graphics that
              present financial figures, market information, and business projections in an organized format.</p>
 
-            <hr className="DividerTwn"/> {/* Line */}
+            <hr className="DividerTw"/> {/* Line */}
 
-            <ShieldAlert className="alertn" size={24} />
-            <span className="Noticen">Important Notice</span>
-            <p className="NoticeTextn">Lorem ipsum dolor sit amet, consectetur adipiscing elit,
+            <ShieldAlert className="alert" size={24} />
+            <span className="Notice">Important Notice</span>
+            <p className="NoticeText">Lorem ipsum dolor sit amet, consectetur adipiscing elit,
             sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim
             veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
             consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum
             dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, 
             sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
 
-            <hr className="DividerTHn" /> {/* Line */}
-            <p className="DescriptionTn">Feedback</p>
+            <hr className="DividerTH" /> {/* Line */}
+            <p className="DescriptionT">Feedback</p>
 
-            <div className="allfeedbackn">
-                <div className="Feedbackn">
+            <div className="allfeedback">
+                <div className="Feedback">
                     
-                    <div className="SmallBlackSquaren"/>
-                    <div className="SmallWhiteSquaren"/>
-                    <p className="quotationMarksP1n">"</p>
-                    <p className="feedbackTextn">The presentation organized our business opportunity into a clear,
+                    <div className="SmallBlackSquare"/>
+                    <div className="SmallWhiteSquare"/>
+                    <p className="quotationMarksP1">"</p>
+                    <p className="feedbackText">The presentation organized our business opportunity into a clear,
                      professional format. The layouts helped present our ideas effectively.</p>
-                    <p className="quotationMarksP2n">"</p>
-                    <img src="public/Images/Feedback1.jpg" alt="AlexanderBrooks" width="200" height="200" className="avatarn"/>
-                    <p className="FeedbackWritern">Alexander Brooks</p>
-                    <p className="FeedbackStarsn">★★★★★</p>
+                    <p className="quotationMarksP2">"</p>
+                    <img src="public/Images/Feedback1.jpg" alt="AlexanderBrooks" width="200" height="200" className="avatar"/>
+                    <p className="FeedbackWriter">Alexander Brooks</p>
+                    <p className="FeedbackStars">★★★★★</p>
 
                 </div>
 
-                <div className="Feedbackn">
+                <div className="Feedback">
                     
-                    <div className="SmallBlackSquaren"/>
-                    <div className="SmallWhiteSquaren"/>
-                    <p className="quotationMarksP1n">"</p>
-                    <p className="feedbackTextn">The pitch deck combined structured information with professional visuals.
+                    <div className="SmallBlackSquare"/>
+                    <div className="SmallWhiteSquare"/>
+                    <p className="quotationMarksP1">"</p>
+                    <p className="feedbackText">The pitch deck combined structured information with professional visuals.
                      I appreciated how clearly the important details were organized.</p>
-                    <p className="quotationMarksP2n">"</p>
-                    <img src="public/Images/Feedback2.jpg" alt="IsabellaCarter" width="200" height="200" className="avatarn"/>
-                    <p className="FeedbackWritern">Isabella Carter</p>
-                    <p className="FeedbackStarsn">★★★★★</p>
+                    <p className="quotationMarksP2">"</p>
+                    <img src="public/Images/Feedback2.jpg" alt="IsabellaCarter" width="200" height="200" className="avatar"/>
+                    <p className="FeedbackWriter">Isabella Carter</p>
+                    <p className="FeedbackStars">★★★★★</p>
 
                 </div>
 
-                <div className="Feedbackn">
+                <div className="Feedback">
                     
-                    <div className="SmallBlackSquaren"/>
-                    <div className="SmallWhiteSquaren"/>
-                    <p className="quotationMarksP1n">"</p>
-                    <p className="feedbackTextn">The charts and layouts made our business 
+                    <div className="SmallBlackSquare"/>
+                    <div className="SmallWhiteSquare"/>
+                    <p className="quotationMarksP1">"</p>
+                    <p className="feedbackText">The charts and layouts made our business 
                     information easier to follow. The finished materials looked polished and professional.</p>
-                    <p className="quotationMarksP2n">"</p>
-                    <img src="public/Images/Feedback3.jpg" alt="RyanAnderson" width="200" height="200" className="avatarn"/>
-                    <p className="FeedbackWritern">Ryan Anderson</p>
-                    <p className="FeedbackStarsn">★★★★☆</p>
+                    <p className="quotationMarksP2">"</p>
+                    <img src="public/Images/Feedback3.jpg" alt="RyanAnderson" width="200" height="200" className="avatar"/>
+                    <p className="FeedbackWriter">Ryan Anderson</p>
+                    <p className="FeedbackStars">★★★★☆</p>
                     
                 </div>
             </div>
 
-            <input type="search" placeholder="| GIVE FEEDBACK HERE" className="typeFn"/>
-            <span className="uraten">☆☆☆☆☆</span>
-            <SendHorizontal className="sendn"size={24} />
+            <input type="search" placeholder="| GIVE FEEDBACK HERE" className="typeF"/>
+            <span className="urate">☆☆☆☆☆</span>
+            <SendHorizontal className="send"size={24} />
             <MakeOrder
                 isOpen={isOpen}
                 closeMakeOrder={() => setIsOpen(false)}

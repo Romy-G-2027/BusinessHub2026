@@ -1,4 +1,4 @@
-import "./ServiceN2.css"
+import "./ServiceN1.css"
 import {Clock, Crown, Check, ShieldAlert, SendHorizontal, Package, DollarSign, X, CalendarClock, ChevronLeft, ClipboardList, Square, ShoppingCartPlus } from "lucide-react";
 import React, { useState } from "react";
 import MakeOrder from "./MarketplacePOP";
@@ -8,18 +8,18 @@ function ServiceNumber2({ onAddToCart }) {
     const [isOpen, setIsOpen] = useState(false);
     return (
         <div className="Services">
-            <p className="tinyMarketplacet">Marketplace</p>
-            <h2 className="STt">Logo Design</h2> 
-            <span className="PriceNt">$7.99</span>
-            <img src="public/Images/Service2.png" alt="LogoDesign" className="ServiceImaget" />
-            <p className="ServiceNamet">Logo Design</p>
-            <Clock className="timet" size={24} />
-            <span className="weekst">1 - 3 Days</span>
-            <span className="ratest"><span className="stars2t">★★★★★ </span><span className="NumberOfRates2">(25)</span></span>
-            <p className="Tagt">Logo Design</p>
-            <a href="./Marketplace"><ChevronLeft className="backt" size={24}/></a>
+            <p className="tinyMarketplace">Marketplace</p>
+            <h2 className="ST">Logo Design</h2> 
+            <span className="PriceN">$7.99</span>
+            <img src="public/Images/Service2.png" alt="LogoDesign" className="ServiceImage" />
+            <p className="ServiceName">Logo Design</p>
+            <Clock className="time" size={24} />
+            <span className="weeks">1 - 3 Days</span>
+            <span className="rates"><span className="stars2">★★★★★ </span><span className="NumberOfRates2">(25)</span></span>
+            <p className="Tag">Logo Design</p>
+            <a href="./Marketplace"><ChevronLeft className="back" size={24}/></a>
 
-            <button onClick={() => setIsOpen(true)} className="addToCartt">
+            <button onClick={() => setIsOpen(true)} className="addToCart">
                Add To Cart
             </button>
            {/* { showBox && (
@@ -31,86 +31,87 @@ function ServiceNumber2({ onAddToCart }) {
            )} */}
         {/*</div>*/}
 
-            <hr className="Dividert"/> {/* Line */}
+            <hr className="Divider"/> {/* Line */}
 
-            <h2 className="Descriptiont">Description</h2>
-            <Check className="checkt"size={24} />
-            <p className="Descriptionit">Custom Logo Creation: 
+            <h2 className="Description">Description</h2>
+            <Check className="check"size={24} />
+            <p className="Descriptioni">Custom Logo Creation: 
             A unique logo developed around your company's name, industry, audience,
              and personality, with a distinctive design that helps establish a recognizable brand identity.</p>
-            <Check className="checkt" size={24} />
-            <p className="Descriptionit">Typography and Color Selection: Carefully chosen fonts and colors
+            <Check className="check" size={24} />
+            <p className="Descriptioni">Typography and Color Selection: Carefully chosen fonts and colors
              that communicate your brand's character while maintaining a professional appearance and visual consistency</p>
-            <Check className="checkt" size={24} />
-            <p className="Descriptionit">Icon and Symbol Development: Custom visual symbols 
+            <Check className="check" size={24} />
+            <p className="Descriptioni">Icon and Symbol Development: Custom visual symbols 
             or graphic elements designed to represent your business concept and 
             complement the overall logo composition.</p>
-            <Check className="checkt" size={24} />
-            <p className="Descriptionit">Digital Logo Deliverables: High-quality logo files 
+            <Check className="check" size={24} />
+            <p className="Descriptioni">Digital Logo Deliverables: High-quality logo files 
             prepared for common digital applications, with suitable versions for websites,
             social media profiles, and other branded materials.</p>
 
-            <hr className="Dividert"/> {/* Line */}
+            <hr className="Divider"/> {/* Line */}
 
-            <ShieldAlert className="alertt" size={24} />
-            <span className="Noticet">Important Notice</span>
-            <p className="NoticeTextt">Lorem ipsum dolor sit amet, consectetur adipiscing elit,
+            <ShieldAlert className="alert" size={24} />
+            <span className="Notice">Important Notice</span>
+            <p className="NoticeText">Lorem ipsum dolor sit amet, consectetur adipiscing elit,
             sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim
             veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
             consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum
             dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, 
             sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
 
-            <hr className="DividerTwt" /> {/* Line */}
-            <p className="DescriptionTt">Feedback</p>
+            <hr className="DividerTw" /> {/* Line */}
+            <hr className="DividerTH" />
+            <p className="DescriptionT">Feedback</p>
 
-            <div className="allfeedbackt">
-                <div className="Feedbackt">
+            <div className="allfeedback">
+                <div className="Feedback">
                     
-                    <div className="SmallBlackSquaret"/>
-                    <div className="SmallWhiteSquaret"/>
-                    <p className="quotationMarksP1t">"</p>
-                    <p className="feedbackTextt">The logo captured the personality of my business
+                    <div className="SmallBlackSquare"/>
+                    <div className="SmallWhiteSquare"/>
+                    <p className="quotationMarksP1">"</p>
+                    <p className="feedbackText">The logo captured the personality of my business
                      perfectly, with a clean design that looks professional and memorable.</p>
-                    <p className="quotationMarksP2t">"</p>
-                    <img src="public/Images/Feedback1.jpg" alt="DanielBrooks" width="200" height="200" className="avatart"/>
-                    <p className="FeedbackWritert">Daniel Brooks</p>
-                    <p className="FeedbackStarst">★★★★★</p>
+                    <p className="quotationMarksP2">"</p>
+                    <img src="public/Images/Feedback1.jpg" alt="DanielBrooks" width="200" height="200" className="avatar"/>
+                    <p className="FeedbackWriter">Daniel Brooks</p>
+                    <p className="FeedbackStars">★★★★★</p>
 
                 </div>
 
-                <div className="Feedbackt">
+                <div className="Feedback">
                     
-                    <div className="SmallBlackSquaret"/>
-                    <div className="SmallWhiteSquaret"/>
-                    <p className="quotationMarksP1t">"</p>
-                    <p className="feedbackTextt">I appreciated the thoughtful use of typography and color, 
+                    <div className="SmallBlackSquare"/>
+                    <div className="SmallWhiteSquare"/>
+                    <p className="quotationMarksP1">"</p>
+                    <p className="feedbackText">I appreciated the thoughtful use of typography and color, 
                     which helped give my brand a distinctive and polished identity.</p>
-                    <p className="quotationMarksP2t">"</p>
-                    <img src="public/Images/Feedback2.jpg" alt="AmiraHassan" width="200" height="200" className="avatart"/>
-                    <p className="FeedbackWritert">Amira Hassan</p>
-                    <p className="FeedbackStarst">★★★★★</p>
+                    <p className="quotationMarksP2">"</p>
+                    <img src="public/Images/Feedback2.jpg" alt="AmiraHassan" width="200" height="200" className="avatar"/>
+                    <p className="FeedbackWriter">Amira Hassan</p>
+                    <p className="FeedbackStars">★★★★★</p>
 
                 </div>
 
-                <div className="Feedbackt">
+                <div className="Feedback">
                     
-                    <div className="SmallBlackSquaret"/>
-                    <div className="SmallWhiteSquaret"/>
-                    <p className="quotationMarksP1t">"</p>
-                    <p className="feedbackTextt">The final logo was versatile, easy to recognize, and suitable
+                    <div className="SmallBlackSquare"/>
+                    <div className="SmallWhiteSquare"/>
+                    <p className="quotationMarksP1">"</p>
+                    <p className="feedbackText">The final logo was versatile, easy to recognize, and suitable
                      for the different platforms where I present my business.</p>
-                    <p className="quotationMarksP2t">"</p>
-                    <img src="public/Images/Feedback3.jpg" alt="EthanMitchell" width="200" height="200" className="avatart"/>
-                    <p className="FeedbackWritert">Ethan Mitchell</p>
-                    <p className="FeedbackStarst">★★★★☆</p>
+                    <p className="quotationMarksP2">"</p>
+                    <img src="public/Images/Feedback3.jpg" alt="EthanMitchell" width="200" height="200" className="avatar"/>
+                    <p className="FeedbackWriter">Ethan Mitchell</p>
+                    <p className="FeedbackStars">★★★★☆</p>
                     
                 </div>
             </div>
 
-            <input type="search" placeholder="| GIVE FEEDBACK HERE" className="typeFt"/>
-            <span className="uratet">☆☆☆☆☆</span>
-            <SendHorizontal className="sendt"size={24} />
+            <input type="search" placeholder="| GIVE FEEDBACK HERE" className="typeF"/>
+            <span className="urate">☆☆☆☆☆</span>
+            <SendHorizontal className="send"size={24} />
 
             <MakeOrder
                 isOpen={isOpen}
