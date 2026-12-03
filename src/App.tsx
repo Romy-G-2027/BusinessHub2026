@@ -8,7 +8,7 @@ import Signin from './Signin';
 import Login from './Login';
 import Marketplace from './Marketplace';
 import MyCart from './MyCart';
-
+import InvestNow from './InvestNow';
 import ServiceNumber1 from './ServiceN1';
 import ServiceNumber2 from './ServiceN2';
 import ServiceNumber3 from './ServiceN3';
