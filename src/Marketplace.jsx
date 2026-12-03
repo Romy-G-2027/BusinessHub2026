@@ -1,17 +1,20 @@
 import './Marketplace.css';
 import {Search, SlidersHorizontal, ShoppingCartPlus} from "lucide-react"; 
 import { useNavigate } from 'react-router-dom';
+import { useState } from "react";
+
 
 function Marketplace () {
 
     const navigate = useNavigate();
+    const [search, setSearch] = useState("");
 
     return (
 
         <div id="Marketplace">
 
             <p className="MarketplaceTitle">Marketplace</p>
-            <input type="search" placeholder="Search" className="SearchB"/>
+            <input type="search" placeholder="Search" className="SearchB" value={search} onChange={(e) => setSearch(e.target.value)}/>
             <Search size={24} className="icons"/>
             <SlidersHorizontal size={24} className="icons"/>
 
@@ -65,7 +68,6 @@ function Marketplace () {
                 <p className="labelT"> Social media</p>
                 <button className="lButton" onClick={() => navigate('/ServiceN3')}>Learn More</button>
                 <ShoppingCartPlus size={24} className="CartP"/>
-                <button className="icon"> </button>
 
             </div>
 

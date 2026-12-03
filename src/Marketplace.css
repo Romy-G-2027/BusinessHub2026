@@ -23,8 +23,7 @@
 .SearchB {
     border-radius:55px;
     border-color: #EED6A5;
-    position:relative;
-    top:50px;
+    transform: translate(00px, 50px);
     width:550px;
     height:25px;
     background-color:#EED6A5;
