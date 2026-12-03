@@ -25,6 +25,7 @@ import CompForm from './CompForm';
 import InvestForm from './InvestForm';
 import Payment from './Payment';
 import Forms from './Forms';
+import Notifications from './Notifications';
 import './App.css';
 
 import { useState, useEffect } from "react";
@@ -75,6 +76,8 @@ function App() {
                 <Route path="/InvestForm" element={<InvestForm />} />
                 <Route path="/Payment" element={<Payment />} />
                 <Route path="/Forms" element={<Forms/>}/>
+                <Route path="/Notifications" element={<Notifications/>}/>
+                
             </Routes>
 
             {showNotification && (

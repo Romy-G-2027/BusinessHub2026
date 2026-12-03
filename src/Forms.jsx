@@ -56,7 +56,6 @@ function Forms() {
 
         return (
             <div className="form-view">
-
                 <div className="back-bar">
                     <button
                         type="button"
@@ -68,12 +67,8 @@ function Forms() {
                 </div>
 
                 <div className="form-view-content">
-                    <ActiveFormView
-                        onBack={goBack}
-                        onSubmitSuccess={goBack}
-                    />
+                    <ActiveFormView onBack={goBack} />
                 </div>
-
             </div>
         );
     }
