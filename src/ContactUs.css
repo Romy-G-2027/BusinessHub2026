@@ -1,0 +1,120 @@
+
+/* CONTACT US MAIN SECTION */
+
+.contact-main {
+    width: 100%;
+    max-width: 950px;
+    margin: 75px auto 120px;
+    padding: 0 20px;
+    text-align: center;
+  }
+  
+  .contact-main h1 {
+    font-size: 42px;
+    font-weight: 700;
+    color: #111;
+    margin-bottom: 15px;
+  }
+  
+  .contact-description {
+    max-width: 700px;
+    margin: 0 auto 28px;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #333;
+  }
+  
+  /* FORM */
+  
+  .contact-form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+  }
+  
+  .subject-input {
+    width: 90%;
+    height: 43px;
+    border: 1px solid #c9c3b9;
+    border-radius: 30px;
+    padding: 0 25px;
+    font-size: 15px;
+    background-color: white;
+    outline: none;
+  }
+  
+  .subject-input:focus {
+    border-color: #c9a65c;
+  }
+  
+  /* MESSAGE BOX */
+  
+  .message-container {
+    width: 90%;
+    height: 350px;
+    border: 1px solid #c9c3b9;
+    border-radius: 12px;
+    background-color: white;
+    padding: 18px 35px;
+  
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .message-container label {
+    font-size: 15px;
+    font-weight: 600;
+    color: #333;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #d4d0c9;
+  }
+  
+  .message-container textarea {
+    width: 100%;
+    height: 100%;
+    border: none;
+    outline: none;
+    resize: none;
+    padding: 15px 5px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+  }
+  
+  /* SUBMIT BUTTON */
+  
+  .submit-button {
+    width: 270px;
+    height: 52px;
+    background-color: transparent;
+    border: 2px solid #c9b58c;
+    border-radius: 12px;
+    color: #826c48;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s ease;
+  }
+  
+  .submit-button:hover {
+    background-color: #e8c77f;
+    color: #302414;
+  }
+  
+  /* RESPONSIVE */
+  
+  @media (max-width: 768px) {
+    .contact-main {
+      margin: 50px auto 70px;
+    }
+  
+    .contact-main h1 {
+      font-size: 32px;
+    }
+  
+    .message-container {
+      height: 300px;
+    }
+  }
+  

@@ -1,0 +1,546 @@
+
+/* MAIN PAGE */
+
+.terrayield-page {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 35px 25px 60px;
+    background-color: #faf9f5;
+    font-family: Arial, sans-serif;
+    color: #292820;
+  }
+  
+  /* TITLE */
+  
+  .terrayield-title {
+    text-align: center;
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 25px;
+  }
+  
+  /* DESCRIPTION AND LEAF IMAGE */
+  
+  .terrayield-intro {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 35px;
+    margin: 0 auto 35px;
+    padding: 0 25px;
+  }
+  
+  .terrayield-description h3 {
+    font-size: 15px;
+    margin-bottom: 8px;
+  }
+  
+  .terrayield-description p {
+    font-size: 14px;
+    line-height: 1.4;
+    max-width: 380px;
+  }
+  
+  .terrayield-image {
+    width: 100%;
+    max-width: 300px;
+    height: 210px;
+    margin: auto;
+    border: 1px solid #b8a98e;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .leaf-art {
+    width: 170px;
+    height: 170px;
+  }
+  
+  /* BUTTONS */
+  
+  .terrayield-buttons {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 30px;
+  }
+  
+  .invest-button {
+    background-color: #e7c47a;
+    color: #42351f;
+    border: 1px solid #d5b46c;
+    border-radius: 5px;
+    padding: 9px 16px;
+    font-size: 11px;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  
+  .contact-terrayield-button {
+    background-color: transparent;
+    color: #5b5140;
+    border: 1px solid #b9aa8c;
+    border-radius: 5px;
+    padding: 9px 14px;
+    font-size: 11px;
+    cursor: pointer;
+  }
+  
+  .invest-button:hover {
+    background-color: #d6b265;
+  }
+  
+  .contact-terrayield-button:hover {
+    background-color: #eee5d2;
+  }
+  
+  /* DASHBOARD */
+  
+  .terrayield-dashboard {
+    width: 100%;
+    border: 2px solid #4d91c5;
+    padding: 15px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 25px 20px;
+  }
+  
+  /* INDIVIDUAL CHART CARDS */
+  
+  .chart-card {
+    min-width: 0;
+    padding: 5px;
+  }
+  
+  .chart-card h3 {
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+  }
+  
+  .mini-leaf {
+    font-size: 17px;
+  }
+  
+  /* REVENUE GROWTH */
+  
+  .growth-chart {
+    display: flex;
+    height: 145px;
+    width: 100%;
+    padding-top: 5px;
+  }
+  
+  .growth-y-labels {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    font-size: 9px;
+    color: #555;
+    padding-right: 8px;
+    padding-bottom: 18px;
+  }
+  
+  .growth-bars {
+    flex: 1;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-around;
+    border-bottom: 1px solid #777;
+    background: repeating-linear-gradient(
+      to bottom,
+      transparent 0,
+      transparent 19px,
+      #e4e0d6 20px
+    );
+    padding: 0 5px;
+  }
+  
+  .growth-item {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 4px;
+    flex: 1;
+    font-size: 9px;
+  }
+  
+  .growth-item span {
+    color: #444;
+  }
+  
+  .growth-item small {
+    font-size: 9px;
+    color: #444;
+    margin-bottom: -17px;
+  }
+  
+  .bar {
+    width: 65%;
+    max-width: 35px;
+  }
+  
+  .green-bar {
+    background-color: #719b49;
+  }
+  
+  .gold-bar {
+    background-color: #e2a51f;
+  }
+  
+  .dark-green-bar {
+    background-color: #286447;
+  }
+  
+  .bar-1 {
+    height: 22%;
+  }
+  
+  .bar-2 {
+    height: 32%;
+  }
+  
+  .bar-3 {
+    height: 45%;
+  }
+  
+  .bar-4 {
+    height: 72%;
+  }
+  
+  .bar-5 {
+    height: 95%;
+  }
+  
+  /* REVENUE MIX */
+  
+  .revenue-mix-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    min-height: 145px;
+  }
+  
+  .pie-chart {
+    width: 125px;
+    height: 125px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: conic-gradient(
+      #548b42 0% 55%,
+      #e4a51e 55% 85%,
+      #318db9 85% 100%
+    );
+    position: relative;
+  }
+  
+  .pie-chart span {
+    position: absolute;
+    color: white;
+    font-size: 10px;
+    font-weight: bold;
+  }
+  
+  .pie-55 {
+    top: 58px;
+    right: 23px;
+  }
+  
+  .pie-30 {
+    bottom: 28px;
+    left: 18px;
+  }
+  
+  .pie-15 {
+    top: 19px;
+    left: 20px;
+  }
+  
+  .pie-legend {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .pie-legend p {
+    font-size: 9px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  
+  .legend-dot {
+    width: 11px;
+    height: 11px;
+    display: inline-block;
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+  
+  .farm {
+    background-color: #548b42;
+  }
+  
+  .projects {
+    background-color: #e4a51e;
+  }
+  
+  .carbon {
+    background-color: #318db9;
+  }
+  
+  /* FINANCIAL PERFORMANCE */
+  
+  .financial-chart {
+    width: 100%;
+    height: 150px;
+    display: flex;
+    position: relative;
+  }
+  
+  .financial-y-labels {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    font-size: 9px;
+    color: #555;
+    padding: 5px 8px 20px 0;
+  }
+  
+  .line-chart {
+    width: 100%;
+    height: 125px;
+    overflow: visible;
+  }
+  
+  .chart-grid line {
+    stroke: #e2dfd7;
+    stroke-width: 0.7;
+  }
+  
+  .gross-line {
+    fill: none;
+    stroke: #555c53;
+    stroke-width: 2;
+  }
+  
+  .profit-line {
+    fill: none;
+    stroke: #d6a33d;
+    stroke-width: 2;
+  }
+  
+  .gross-point {
+    fill: #555c53;
+  }
+  
+  .profit-point {
+    fill: #d6a33d;
+  }
+  
+  .financial-years {
+    position: absolute;
+    bottom: 2px;
+    left: 35px;
+    right: 5px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 9px;
+  }
+  
+  .line-legend {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    font-size: 9px;
+    margin-top: 5px;
+  }
+  
+  .line-legend span:first-child {
+    color: #555c53;
+  }
+  
+  .line-legend span:last-child {
+    color: #d6a33d;
+  }
+  
+  /* SUSTAINABILITY IMPACT */
+  
+  .sustainability-chart {
+    width: 100%;
+    height: 150px;
+    display: flex;
+  }
+  
+  .sustainability-y-labels {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    font-size: 9px;
+    padding-right: 7px;
+    padding-bottom: 22px;
+  }
+  
+  .sustainability-bars {
+    flex: 1;
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-end;
+    border-bottom: 1px solid #777;
+    background: repeating-linear-gradient(
+      to bottom,
+      transparent 0,
+      transparent 29px,
+      #e4e0d6 30px
+    );
+  }
+  
+  .sustainability-group {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    flex: 1;
+    gap: 5px;
+  }
+  
+  .sustainability-pair {
+    height: 115px;
+    display: flex;
+    align-items: flex-end;
+    gap: 4px;
+  }
+  
+  .sustain-bar {
+    width: 13px;
+  }
+  
+  .year-2026 {
+    background-color: #548b42;
+  }
+  
+  .year-2027 {
+    background-color: #e4a51e;
+  }
+  
+  .h1 { height: 18px; }
+  .h2 { height: 25px; }
+  .h3 { height: 35px; }
+  .h4 { height: 70px; }
+  .h5 { height: 85px; }
+  .h6 { height: 55px; }
+  .h7 { height: 20px; }
+  .h8 { height: 30px; }
+  
+  .sustainability-group small {
+    font-size: 8px;
+    text-align: center;
+    min-height: 25px;
+  }
+  
+  .sustainability-legend {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    font-size: 9px;
+    margin-top: 5px;
+  }
+  
+  /* RESPONSIVE DESIGN */
+  
+  @media (max-width: 768px) {
+  
+    .terrayield-page {
+      padding: 25px 15px 40px;
+    }
+  
+    .terrayield-intro {
+      grid-template-columns: 1fr 1fr;
+      gap: 15px;
+      padding: 0 5px;
+    }
+  
+    .terrayield-description p {
+      font-size: 12px;
+    }
+  
+    .terrayield-image {
+      height: 170px;
+    }
+  
+    .leaf-art {
+      width: 130px;
+      height: 130px;
+    }
+  
+    .terrayield-dashboard {
+      padding: 10px;
+      gap: 20px 10px;
+    }
+  
+    .chart-card h3 {
+      font-size: 12px;
+    }
+  
+    .revenue-mix-content {
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+  
+    .pie-chart {
+      width: 95px;
+      height: 95px;
+    }
+  
+    .pie-55 {
+      top: 44px;
+      right: 17px;
+    }
+  
+    .pie-30 {
+      bottom: 20px;
+      left: 13px;
+    }
+  
+    .pie-15 {
+      top: 14px;
+      left: 15px;
+    }
+  
+  }
+  
+  @media (max-width: 480px) {
+  
+    .terrayield-intro {
+      grid-template-columns: 1fr;
+    }
+  
+    .terrayield-image {
+      width: 100%;
+    }
+  
+    .terrayield-dashboard {
+      grid-template-columns: 1fr;
+      grid-template-rows: auto;
+    }
+  
+    .chart-card {
+      padding: 10px;
+    }
+  
+    .revenue-mix-content {
+      flex-wrap: nowrap;
+    }
+  
+  }
+  

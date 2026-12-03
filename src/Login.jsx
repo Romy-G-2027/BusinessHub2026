@@ -2,8 +2,6 @@ import {Link, useNavigate} from 'react-router-dom';
 import "./Login.css"
 
 
-
-
 function Login () {
     const navigate = useNavigate();
   return(
@@ -51,37 +49,24 @@ function Login () {
                         </div>
                   </form>
 
+                   <div id="linksDiv">
+                        <div id="linkToSigUp"> Dont have an account.
+                            <a href="https://businesshub2026-ffbk-2jb2xh9r--5173--e1edbc98.local-corp.webcontainer.io/Signin"> Sign Up </a>
+                        </div>
+                        
+                        <div>
+                            <a href="https://businesshub2026-ffbk-2jb2xh9r--5173--e1edbc98.local-corp.webcontainer.io/Forgotpassword">forgot pasword</a>
+                        </div>
+                   </div>
 
 
-
-                  <div id="linksDiv">
-                       <div id="linkToSigUp"> Dont have an account {''}
-                           <Link to="/Signin"> Sign Up </Link>
-                       </div>
-                      
-                       <div>
-                           <Link to="/Forgotpassword">forgot pasword</Link>
-                       </div>
-                  </div>
-
-
-
-
-              </div>
-          </div>
-        
-      </div>
-  );
+               </div>
+           </div>
+          
+       </div>
+   );
 }
 
 
-
-
 export default Login;
-
-
-
-
-
-
 

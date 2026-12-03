@@ -1,12 +1,18 @@
 import { useState } from "react";
-import { useNavigate } from "react-router-dom";
 import "./InvestForm.css";
 import { SendHorizontal } from "lucide-react";
 import Popup from "./Popup";
 
-function InvestForm({ onBack }) {
+function InvestForm({ onSubmitSuccess }) {
     const [isPopupOpen, setIsPopupOpen] = useState(false);
-    const navigate = useNavigate();
+
+    const handleSubmit = (e) => {
+        e.preventDefault();
+
+        if (onSubmitSuccess) {
+            onSubmitSuccess();
+        }
+    };
 
     return (
         <main className="investment-page">
@@ -26,14 +32,7 @@ function InvestForm({ onBack }) {
 
             <form
                 className="investment-form"
-                onSubmit={(e) => {
-                    e.preventDefault();
-                    if (onBack) {
-                        onBack();
-                    } else {
-                        navigate("/Forms");
-                    }
-                }}
+                onSubmit={handleSubmit}
             >
 
                 <div className="investment-row">

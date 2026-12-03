@@ -1,7 +1,6 @@
 import { Link, useNavigate } from 'react-router-dom';
 import "./Forgotpassword.css"
 
-
 function Forgotpassword () {
     const navigate = useNavigate();
    return(
@@ -64,8 +63,4 @@ function Forgotpassword () {
    );
 }
 
-
 export default Forgotpassword;
-
-
-
