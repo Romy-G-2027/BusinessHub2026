@@ -371,14 +371,14 @@
 }
 
 .back {
-    width:25px;
-    height:25px;
-    background-color: white;
-    border-radius:5px;
-    border-color:#BC7C03; 
-    border-style: solid;
-    border-width:1.5px;
-    position:absolute;
-    left:210px;
-    top:140px;
+   width:25px;
+   height:25px;
+   background-color: white;
+   border-radius:5px;
+   border-color:#BC7C03;
+   border-style: solid;
+   border-width:1.5px;
+   position:relative;
+   bottom:640px;
+   right:325px;
 }
