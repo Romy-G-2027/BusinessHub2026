@@ -30,9 +30,9 @@ function FooterNew() {
        <div className="footer-new-social">
          <p>Follow Us On:</p>
          <div className= "logos">
-          <a href ="https://www.remove.bg/upload"><img src="public/images/instalogo.png" alt="Insta Logo" /></a>
-          <a href ="https://www.remove.bg/upload"><img src="public/images/tiktok2.png" alt="Tiktok Logo" /></a>
-          <a href ="https://www.remove.bg/upload"><img src="public/images/facebook4.png" alt="Facebook Logo" /></a>
+          <a href ="https://www.instagram.com/business_hub_2026?fqnt=MTB1dTZ0NXJyYXlwOQ%3D%3D&utm_source=qr"><img src="public/images/instalogo.png" alt="Insta Logo" /></a>
+          <a href ="https://www.tiktok.com/@business.hub111?_r=1&_t=ZP-9BvnDtotQpK"><img src="public/images/tiktok2.png" alt="Tiktok Logo" /></a>
+          <a href ="https://www.facebook.com/share/1FWFffLq6b/?mibextid=wwXIfr"><img src="public/images/facebook4.png" alt="Facebook Logo" /></a>
 
          </div>
          

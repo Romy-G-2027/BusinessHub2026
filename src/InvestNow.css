@@ -1,0 +1,189 @@
+.invest-request-page {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #fffdf0;
+    color: #171717;
+    font-family: Arial, sans-serif;
+}
+
+.invest-request-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 35px 55px 15px;
+}
+
+.invest-back,
+.invest-close {
+    background: none;
+    border: none;
+    color: #D8B56D;
+    cursor: pointer;
+}
+
+.invest-back svg,
+.invest-close svg {
+    width: 20px;
+    height: 20px;
+}
+
+.invest-request-heading {
+    text-align: center;
+    padding: 15px 20px 25px;
+}
+
+.invest-request-heading h1 {
+    font-size: 32px;
+    margin: 0 0 12px;
+    font-weight: bold;
+}
+
+.invest-request-heading p {
+    font-size: 14px;
+    max-width: 550px;
+    margin: auto;
+    line-height: 1.5;
+}
+
+.invest-company-name {
+    border-top: 2px solid #eee6ca;
+    border-bottom: 2px solid #eee6ca;
+    text-align: center;
+    padding: 12px;
+}
+
+.invest-company-name h2 {
+    font-size: 23px;
+    margin: 0;
+}
+
+.invest-company-name span {
+    color: #D8B56D;
+    text-decoration: underline;
+}
+
+.invest-request-form h3 {
+    font-size: 19px;
+    margin: 0 0 12px;
+}
+
+.invest-request-form p {
+    font-size: 14px;
+    margin: 0 0 22px;
+}
+
+.invest-contact-section {
+    text-align: center;
+    padding: 35px 30px 55px;
+    border-bottom: 2px dashed #eee6ca;
+}
+
+.invest-contact-row {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    margin-top: 25px;
+}
+
+.invest-input-group {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    width: 280px;
+    max-width: 40%;
+}
+
+.invest-input-group label {
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.invest-input-group input,
+.invest-amount-input {
+    height: 42px;
+    border: 1.5px solid #D8B56D;
+    border-radius: 7px;
+    background-color: white;
+    padding: 8px 12px;
+    font-size: 14px;
+    box-sizing: border-box;
+    outline: none;
+}
+
+.invest-input-group input:focus,
+.invest-amount-input:focus {
+    border-color: #D8B56D;
+}
+
+.invest-amount-section {
+    text-align: center;
+    padding: 35px 40px 45px;
+    border-bottom: 2px dashed #eee6ca;
+}
+
+.invest-amount-input {
+    width: 80%;
+    height: 42px;
+    margin-top: 15px;
+}
+
+.invest-submit-section {
+    padding: 50px 15% 55px;
+    text-align: center;
+}
+
+.invest-submit-section button {
+    width: 100%;
+    height: 45px;
+    background-color: white;
+    border: 1.5px solid #D8B56D;
+    border-radius: 7px;
+    color: #D8B56D;
+    font-size: 16px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    cursor: pointer;
+}
+
+.invest-submit-section button:hover {
+    background-color: #f5efd9;
+}
+
+@media (max-width: 600px) {
+    .invest-request-heading h1 {
+        font-size: 25px;
+    }
+
+    .invest-request-heading p {
+        font-size: 12px;
+    }
+
+    .invest-contact-row {
+        gap: 15px;
+    }
+
+    .invest-input-group {
+        width: 45%;
+        max-width: none;
+    }
+
+    .invest-input-group input {
+        width: 100%;
+    }
+
+    .invest-amount-input {
+        width: 95%;
+    }
+
+    .invest-submit-section {
+        padding: 35px 8%;
+    }
+
+    .invest-request-top {
+        padding: 25px 25px 10px;
+    }
+}
