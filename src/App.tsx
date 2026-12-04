@@ -8,7 +8,7 @@ import Signin from './Signin';
 import Login from './Login';
 import Marketplace from './Marketplace';
 import MyCart from './MyCart';
-
+import InvestNow from './InvestNow';
 import ServiceNumber1 from './ServiceN1';
 import ServiceNumber2 from './ServiceN2';
 import ServiceNumber3 from './ServiceN3';
@@ -71,6 +71,8 @@ function App() {
                 <Route path="/ServiceN8" element={<ServiceNumber8 onAddToCart={handleAddToCart}/>} />
                 <Route path="/ServiceN9" element={<ServiceNumber9 onAddToCart={handleAddToCart}/>} />
 
+
+                <Route path="/InvestNow" element={<InvestNow />} />
                 <Route path="/InvestAgreement" element={<InvestAgreement />} />
                 <Route path="/CompForm" element={<CompForm />} />
                 <Route path="/InvestForm" element={<InvestForm />} />
