@@ -35,7 +35,7 @@ function NavigationBar() {
                 <Link to="/Marketplace">Marketplace</Link>
                 <Link to="/Investments">Investments</Link>
                 <Link to="/Forms">Forms</Link>
-                <Link to="/">Contact Us</Link>
+                <Link to="/InvestNow">Contact Us</Link>
             </nav>
 
             <div className="NavR">
