@@ -8,7 +8,7 @@ function InvestmentsSearch () {
 
 
            <h2 id="investmentTitle"> Investments </h2>
-           <input type="search" placeholder="search"></input>
+           <input type="search" placeholder="Search"></input>
            <Search size={24}/>
 
 
