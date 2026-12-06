@@ -10,6 +10,7 @@ function Home () {
            <div className="hero">
                <div className="hP-introContainer">
                    <h1 className="Title" id="BHTitle">Business Hub</h1>
+                   <p className="slogan">Your Vision. Our Mission. Your Golden Ambition.</p>
                    <p>We help small businesses turn ideas into brilliant brands by supplying affordable design tools, business resources, and opportunities to connect wih potential investors. With our market place, learning hub and investors page we entrepreneurs are able to create professional marketing develop essential business skills, and explore opportunities for growth. </p>
                    <button onClick={() => navigate('/Signin')}>Get Started</button>
                </div>

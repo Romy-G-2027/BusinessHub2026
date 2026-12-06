@@ -1,4 +1,3 @@
-
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import { useNavigate } from "react-router-dom";
 
@@ -32,6 +31,10 @@ import Companyi2 from './Companyi2';
 import Companyi3 from './Companyi3';
 import Companyi4 from './Companyi4';
 import Companyi5 from './Companyi5';
+import Companyi6 from './Companyi6';
+import Companyi7 from './Companyi7';
+import Companyi8 from './Companyi8';
+import Companyi9 from './Companyi9';
 
 
 import './App.css';
@@ -40,11 +43,16 @@ import { useState, useEffect } from "react";
 
 function App() {
     const [showNotification, setShowNotification] = useState(false);
+    const [showSecondNotification, setShowSecondNotification] = useState(false);
     
 
     function handleAddToCart() {
       setShowNotification(true);
   }
+
+  function handleSecondNotification() {
+    setShowSecondNotification(true);
+}
 
     useEffect(() => {
         if (!showNotification) return;
@@ -57,13 +65,26 @@ function App() {
         return () => clearTimeout(timer);
     }, [showNotification]);
 
+    useEffect(() => {
+        if (!showSecondNotification) return;
+    
+        const timer = setTimeout(() => {
+            setShowSecondNotification(false);
+        }, 3000);
+    
+        return () => clearTimeout(timer);
+    }, [showSecondNotification]);
+
     return (
         <BrowserRouter>
             <NavigationBar />
 
             <Routes>
                 <Route path="/" element={<Home />} />
-                <Route path="/Marketplace" element={<Marketplace />} />
+                <Route
+                    path="/Marketplace"
+                    element={<Marketplace onShowNotification={handleSecondNotification} />}
+                />
                 <Route path="/Investments" element={<InvestmentsSearch />} />
                 <Route path="/MyCart" element={<MyCart />} />
                 <Route path="/Login" element={<Login />} />
@@ -91,14 +112,25 @@ function App() {
                 <Route path="/Companyi2" element={<Companyi2/>} />
                 <Route path="/Companyi3" element={<Companyi3/>} />
                 <Route path="/Companyi4" element={<Companyi4/>} />
-                <Route path="/Companyi5" element={<Companyi5/>} />         
-                
+                <Route path="/Companyi5" element={<Companyi5/>} />      
+                <Route path="/Companyi6" element={<Companyi6/>} />    
+                <Route path="/Companyi7" element={<Companyi7/>} />       
+                <Route path="/Companyi8" element={<Companyi8/>} />    
+                <Route path="/Companyi9" element={<Companyi9/>} /> 
+
             </Routes>
 
             {showNotification && (
                 <div className="cartNotification">
                     <span>✓</span>
-                    The Golden Package successfully added to cart!
+                    Your item is successfully added to cart!
+                </div>
+            )}
+
+            {showSecondNotification && (
+                <div className="secondNotification">
+                    <span>✓</span>
+                    Your item is successfully added to cart!
                 </div>
             )}
 

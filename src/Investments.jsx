@@ -1,6 +1,6 @@
 
 import './Investments.css';
-import { Search } from "lucide-react";
+import { Search, SlidersHorizontal } from "lucide-react";
 import { useNavigate } from 'react-router-dom';
 
 function InvestmentsSearch() {
@@ -68,10 +68,14 @@ function InvestmentsSearch() {
 
             <h2 id="investmentTitle">Investments</h2>
 
-            <div className="InvestmentSearch">
+            <input type="search" placeholder="Search" className="SearchB2"/>
+            <Search size={24} className="icons2"/>
+            <SlidersHorizontal size={24} className="icons2"/>
+            
+            {/*<div className="InvestmentSearch">
                 <input type="search" placeholder="Search investments..." />
                 <Search size={24} />
-            </div>
+    </div>*/}
 
             <div className="InvestmentGrid">
                 {companies.map((company) => (

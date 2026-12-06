@@ -186,7 +186,7 @@
 .cartNotification {
   position: fixed;
   top: 100px;
-  right: 30px;
+  right: 640px;
   background-color: #222;
   color: white;
   padding: 18px 25px;
@@ -214,4 +214,25 @@
       opacity: 1;
       transform: translateX(0);
   }
+}
+
+.secondNotification {
+  position: fixed;
+  top: 100px;
+  right: 640px;
+  background-color: #222;
+  color: white;
+  padding: 18px 25px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  z-index: 9999;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  animation: notificationAppear 0.3s ease;
+}
+
+.secondNotification span {
+  color: #BC7C03;
+  font-size: 20px;
 }

@@ -2,9 +2,10 @@ import './Marketplace.css';
 import {Search, SlidersHorizontal, ShoppingCartPlus} from "lucide-react"; 
 import { useNavigate } from 'react-router-dom';
 import { useState } from "react";
+import { Link } from "react-router-dom";
 
 
-function Marketplace () {
+function Marketplace({ onShowNotification }) {
 
     const navigate = useNavigate();
     const [search, setSearch] = useState("");
@@ -33,7 +34,13 @@ function Marketplace () {
                 <p className="rating"><span className="stars">★★★★★ </span><span className="NumberOfRates">(45)</span></p>
                 <p className="label"> Most Ordered</p>
                 <button className="lButton" onClick={() => navigate('/ServiceN1')}>Learn More</button>
-                <ShoppingCartPlus size={24} className="CartP" />
+                <button
+                    className="cartIconButton"
+                    onClick={onShowNotification}
+                    aria-label="Add to cart"
+                >
+                    <ShoppingCartPlus size={24} className="CartP"/>
+                </button>
 
             </div>
 
@@ -50,7 +57,13 @@ function Marketplace () {
                 <p className="rating"><span className="stars">★★★★★ </span><span className="NumberOfRates">(25)</span></p>
                 <p className="label"> Logo Design</p>
                 <button className="lButton" onClick={() => navigate('/ServiceN2')}>Learn More</button>
-                <ShoppingCartPlus size={24} className="CartP" />
+                <button
+                    className="cartIconButton"
+                    onClick={onShowNotification}
+                    aria-label="Add to cart"
+                >
+                    <ShoppingCartPlus size={24} className="CartP"/>
+                </button>
 
             </div>
 
@@ -67,7 +80,13 @@ function Marketplace () {
                 <p className="label"> Business Card</p>
                 <p className="labelT"> Social media</p>
                 <button className="lButton" onClick={() => navigate('/ServiceN3')}>Learn More</button>
-                <ShoppingCartPlus size={24} className="CartP"/>
+                <button
+                    className="cartIconButton"
+                    onClick={onShowNotification}
+                    aria-label="Add to cart"
+                >
+                    <ShoppingCartPlus size={24} className="CartP"/>
+                </button>
 
             </div>
 
@@ -85,7 +104,13 @@ function Marketplace () {
                 <p className="label"> Social media</p>
                 <p className="labelT"> Advertisements</p>
                 <button className="lButton" onClick={() => navigate('/ServiceN4')}>Learn More</button>
-                <ShoppingCartPlus size={24} className="CartP"/>
+                <button
+                    className="cartIconButton"
+                    onClick={onShowNotification}
+                    aria-label="Add to cart"
+                >
+                    <ShoppingCartPlus size={24} className="CartP"/>
+                </button>
 
             </div>
  
@@ -103,7 +128,13 @@ function Marketplace () {
                 <p className="label"> Flyers Design</p>
                 <p className="labelT"> Advertisements</p>
                 <button className="lButton" onClick={() => navigate('/ServiceN5')}>Learn More</button>
-                <ShoppingCartPlus size={24} className="CartP" />
+                <button
+                    className="cartIconButton"
+                    onClick={onShowNotification}
+                    aria-label="Add to cart"
+                >
+                    <ShoppingCartPlus size={24} className="CartP"/>
+                </button>
 
             </div>
 
@@ -120,7 +151,13 @@ function Marketplace () {
                 <p className="rating"><span className="stars">★★★★★ </span><span className="NumberOfRates">(25)</span></p>
                 <p id="vI"> Video Advertisements</p>
                 <button className="lButton" onClick={() => navigate('/ServiceN6')}>Learn More</button>
-                <ShoppingCartPlus size={24} className="CartP" />
+                <button
+                    className="cartIconButton"
+                    onClick={onShowNotification}
+                    aria-label="Add to cart"
+                >
+                    <ShoppingCartPlus size={24} className="CartP"/>
+                </button>
 
             </div>
 
@@ -138,7 +175,13 @@ function Marketplace () {
                 <p className="label"> Courses </p>
                 <p className="labelT"> Educational </p>
                 <button className="lButton" onClick={() => navigate('/ServiceN7')}>Learn More</button>
-                <ShoppingCartPlus size={24} className="CartP" />
+                <button
+                    className="cartIconButton"
+                    onClick={onShowNotification}
+                    aria-label="Add to cart"
+                >
+                    <ShoppingCartPlus size={24} className="CartP"/>
+                </button>
 
             </div>
 
@@ -156,7 +199,13 @@ function Marketplace () {
                 <p className="label"> Courses </p>
                 <p className="labelT"> Educational </p>
                 <button className="lButton" onClick={() => navigate('/ServiceN8')}>Learn More</button>
-                <ShoppingCartPlus size={24} className="CartP" />
+                <button
+                    className="cartIconButton"
+                    onClick={onShowNotification}
+                    aria-label="Add to cart"
+                >
+                    <ShoppingCartPlus size={24} className="CartP"/>
+                </button>
 
             </div>
 
@@ -174,7 +223,13 @@ function Marketplace () {
                 <p className="label"> Courses </p>
                 <p className="labelT"> Educational </p>
                 <button className="lButton" onClick={() => navigate('/ServiceN9')}>Learn More</button>
-                <ShoppingCartPlus size={24} className="CartP" />
+                <button
+                    className="cartIconButton"
+                    onClick={onShowNotification}
+                    aria-label="Add to cart"
+                >
+                    <ShoppingCartPlus size={24} className="CartP"/>
+                </button>
         </div>
             </div>
         </div>
