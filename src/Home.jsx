@@ -21,7 +21,7 @@ function Home () {
            </div>
 
          <div className="hP-aboutContainer">
-             <div className="Title"><h2>About:</h2></div>
+             <div className="Title" id="aboutTitle"><h2>About:</h2></div>
              <div className="aboutInformation">
 
                     <div className="leftColumn">
@@ -65,7 +65,7 @@ function Home () {
 
 
          <div className="WWOContainer">
-                   <div className="Title"><h2>What We Offer:</h2></div>
+                   <div className="Title" id="WWOTitle"><h2>What We Offer:</h2></div>
                     <div className="iconFlexbox">
                         <div className="iconinfo">
 
@@ -92,7 +92,7 @@ function Home () {
            </div>
 
            <div className="testimonialsContainer">
-                   <div className="Title"><h2>Testimonials:</h2></div>
+                   <div className="Title" id="testimonialsTitle"><h2>Testimonials:</h2></div>
                     <div className="testimonialsFlexbox">
                         <div className="testimonialsinfo">
 
