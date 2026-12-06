@@ -28,7 +28,7 @@ function Home () {
                     </div>
 
 
-                    <div classname="rightColumn">
+                    <div className="rightColumn">
                         <div className="aboutBox">
                             <p>We are business hub and our mission is to help starting business shine and maintain their budget. As surveys support small starting business struggle with their budget, managing clients and having their business in check. As we understand that struggle we are supporting these starting business with all the packages of marketing, services, connections with professional freelancers, and opportunities to get investments. Not only that but we will help you manage your budget and company through our courses and training so you successfully manage your company. Welcome to this business hub where you find everything to make your business bloom from logos, businesses cards, website and more to courses and investment opportunities all at one place with reasonable prices!</p>
                         </div>
