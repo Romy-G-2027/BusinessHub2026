@@ -51,11 +51,11 @@ function Login () {
 
                    <div id="linksDiv">
                         <div id="linkToSigUp"> Dont have an account.
-                            <a href="https://businesshub2026-ffbk-2jb2xh9r--5173--e1edbc98.local-corp.webcontainer.io/Signin"> Sign Up </a>
+                            <a href="/Signin"> Sign Up </a>
                         </div>
                         
                         <div>
-                            <a href="https://businesshub2026-ffbk-2jb2xh9r--5173--e1edbc98.local-corp.webcontainer.io/Forgotpassword">forgot pasword</a>
+                            <a href="/Forgotpassword">forgot pasword</a>
                         </div>
                    </div>
 
