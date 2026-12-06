@@ -3,7 +3,7 @@
 #InvestmentsGeneral {
    background-color: #FFFCF0;
    padding: 40px 8%;
-   min-height: 100vh;
+   min-height: 50vh;
    box-sizing: border-box;
 }
 
@@ -48,27 +48,28 @@
 /* COMPANY GRID */
 
 .InvestmentGrid {
-   display: grid;
-   grid-template-columns: repeat(3, 270px);
-   align-items: center;
-   justify-content: center;
-   padding: 10px;
-   column-gap: 0;
-   row-gap: 42px;
-   margin-top:50px;
+      display: grid;
+      grid-template-columns: repeat(3, 270px);
+      align-items: center;
+      justify-content: start;
+      position: relative;
+      left: -65px;
+      top:-20px;
+      padding: 10px;
+      column-gap: 65px;
+      row-gap: 15px;
+      margin-top: 50px;
 }
 
-/* COMPANY CARDS */
-
-/* COMPANY NAME */
 
 .CompanyName {
    grid-column: 1 / -1;
    grid-row: 1;
 
    text-align: center;
-   font-size: 15px;
-   font-weight: bold;
+   padding-top:10px;
+   font-size: 23px;
+   font-weight: 650;
 
    margin: 0 0 8px;
    color: #000;
@@ -80,11 +81,12 @@
    grid-column: 1;
    grid-row: 2;
 
-   font-size: 12px;
-   line-height: 1.4;
+   font-size: 15px;
+   line-height: 1.2;
    color: #222;
 
    margin: 0;
+   text-align:left;
    align-self: center;
 }
 
@@ -105,12 +107,6 @@
    align-self: center;
 }
 
-/* LEARN MORE BUTTON */
-
-
-button.LearnMore:hover {
-   background: #C5A967 !important;
-}
 
 /* RESPONSIVE */
 
@@ -145,8 +141,8 @@ button.LearnMore:hover {
    grid-template-columns: 1fr 75px;
    grid-template-rows: 25px 1fr 30px;
 
-   width: 220px;
-   height: 150px;
+   width: 310px;
+   height: 220px;
 
    margin: 23px;
    padding: 10px;
@@ -160,33 +156,6 @@ button.LearnMore:hover {
    box-sizing: border-box;
 }
 
-/* COMPANY NAME */
-
-.CompanyName {
-   grid-column: 1 / -1;
-   grid-row: 1;
-
-   text-align: center;
-   font-size: 15px;
-   font-weight: bold;
-
-   margin: 0;
-   color: #000;
-}
-
-/* COMPANY DESCRIPTION */
-
-.CompanyDescription {
-   grid-column: 1;
-   grid-row: 2;
-
-   font-size: 10px;
-   line-height: 1.4;
-   color: #222;
-
-   margin: 0;
-   align-self: start;
-}
 
 /* COMPANY LOGO */
 
@@ -217,8 +186,8 @@ button.LearnMore {
    width: 125px;
    height: 25px;
 
-   background: #E8DAB0 !important;
-   color: #29251C !important;
+   color:black;
+   background-color:#DFB361;
 
    border: none !important;
    border-radius: 3px;
@@ -231,7 +200,11 @@ button.LearnMore {
 }
 
 button.LearnMore:hover {
-   background: #C5A967 !important;
+   background-color: white;
+   border-color:#BC7C03 !important; 
+   color:#B88E2F !important;
+   border-style: solid !important;
+   border-width:1.5px !important;
 }
 
 
@@ -255,7 +228,7 @@ button.LearnMore:hover {
    background-color:#EED6A5;
 }
 
-.icon2 {
+.icons2 {
    width: 25px;
    height: 25px;
    color: black;

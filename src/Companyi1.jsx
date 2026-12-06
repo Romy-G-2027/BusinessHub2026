@@ -1,7 +1,12 @@
 import './Companyi1.css'
 import {ChevronLeft} from "lucide-react";
+import { useNavigate } from 'react-router-dom';
+import { useState } from 'react';
+import InvestNow from './InvestNow';
 
 function Company () {
+    const navigate = useNavigate();
+    const [isInvestOpen, setIsInvestOpen] = useState(false);
     return (
         <div className= "companyInfo">
             <p className="companyName">Voltaris Energy</p>
@@ -10,11 +15,16 @@ function Company () {
             energy-management technologies. Its solutions help commercial buildings and industrial facilities store 
             and manage electricity more efficiently. The company aims to support modern energy infrastructure
             through battery innovation and smarter energy management.</p>
-            <button className="InvestN">Invest Now</button>
-            <button className="contactC">Contact Voltaris Energy</button>
+            <button className="InvestN" onClick={() => setIsInvestOpen(true)}>Invest Now</button>
+            <button className="contactC" onClick={() => navigate('/ContactCompany')}>Contact Voltaris Energy</button>
             <img className="logo" src="public/Images/3.png" alt= "Logo Design" />
             <img className="statisitcs" src="public/Images/Company6.png" alt= "Logo Design" />
             <a href="./Investments"><ChevronLeft className="backButton" size={24}/></a>
+            {isInvestOpen && (
+                <InvestNow
+                    closePopup={() => setIsInvestOpen(false)}
+                />
+            )}
         </div>
     );
 };

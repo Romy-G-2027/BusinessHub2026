@@ -28,7 +28,7 @@ function Login () {
               <div>
                     <form onSubmit={(e) => {
                         e.preventDefault();
-                        navigate("/")
+                        navigate("/Marketplace")
                     }}>
                         <div>
                             <p className="inpLabel"><label htmlFor="Email">Email Adress</label></p>

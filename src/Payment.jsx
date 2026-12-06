@@ -1,7 +1,8 @@
 import './Payment.css';
-import {ChevronLeft,ChevronDown, X, Earth, BuildingComplex } from "lucide-react"; 
+import { X } from "lucide-react";
+import { useEffect, useState } from "react";
 
-function Payment({ isOpen, closePayment }) {
+function Payment({ isOpen, closePayment, onThirdNotification }) {
     return (
         <div className="payment">
 
@@ -10,7 +11,7 @@ function Payment({ isOpen, closePayment }) {
                     <div className="payment-content">
 
                         <button
-                            className="payment-close"
+                            className="payment-close2"
                             onClick={closePayment}
                         >
                             <X size={30} />
@@ -75,13 +76,21 @@ function Payment({ isOpen, closePayment }) {
             </div>
             
             <br/>
-            <img src="public/Images/Visa.png" alt="Visa&MasterCard" width="170" height="50" className="visa"/>
+            <img src="public/Images/Visa.png" alt="Visa&MasterCard" className="visa"/>
             <button className="PAypal">
-            <img src="public/Images/Paypal.png" alt="Paypal" width="170" height="50" className="Paypal"/>
+            <img src="public/Images/Paypal.png" alt="Paypal"  className="Paypal"/>
             </button>
-            <button className="Purchase">Purchase</button>
-            </div>
+            <button
+                className="Purchase"
+                onClick={() => {
+                    console.log("PURCHASE BUTTON WORKS!");
+                    onThirdNotification();
+                }}
+            >
+                Purchase
+            </button>
             <p className="or">OR</p>
+            </div>
         </div>
         )}
     </div>

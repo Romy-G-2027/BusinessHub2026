@@ -53,12 +53,11 @@ function ServiceNumber7({ onAddToCart }) {
 
             <ShieldAlert className="alertv" size={24} />
             <span className="Noticev">Important Notice</span>
-            <p className="NoticeTextv">Lorem ipsum dolor sit amet, consectetur adipiscing elit,
-            sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim
-            veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
-            consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum
-            dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, 
-            sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+            <p className="NoticeText">Business Hub offers select services, including the Golden Package, at reduced, startup-friendly prices to make 
+            professional business support more accessible. In exchange, Business Hub may receive 2–5% equity in the company as it grows, 
+            while investment opportunities may involve a 2–5% equity stake, subject to mutual agreement between all parties. All equity 
+            arrangements, percentages, and conditions will be clearly established and documented in advance to ensure transparency, fairness, 
+            and shared long-term growth.</p>
 
             <hr className="DividerTHv" /> {/* Line */}
             <p className="DescriptionTv">Feedback</p>

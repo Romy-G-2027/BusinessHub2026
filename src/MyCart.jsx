@@ -2,8 +2,9 @@ import './MyCart.css';
 import {X, Package,TvMinimalPlay, PencilRuler, ShoppingBag} from "lucide-react"; 
 import { useState } from "react";
 import Payment from "./Payment";
+import { useEffect } from "react";
 
-function MyCart() {
+function MyCart({ onThirdNotification }) {
 
     const [isPaymentOpen, setIsPaymentOpen] = useState(false);
 
@@ -43,6 +44,7 @@ function MyCart() {
             <Payment
                 isOpen={isPaymentOpen}
                 closePayment={() => setIsPaymentOpen(false)}
+                onThirdNotification={onThirdNotification}
             />
         </div> 
     );

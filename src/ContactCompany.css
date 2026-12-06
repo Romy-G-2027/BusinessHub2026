@@ -3,10 +3,11 @@
 
 .company-main {
     width: 100%;
-    max-width: 900px;
-    margin: 40px auto 65px;
+    max-width: 1084px;
+    height:1000px;
     padding: 0 20px;
     text-align: center;
+    background-color:#FFFBEB;
   }
   
   /* BACK AND CLOSE BUTTONS */
@@ -18,6 +19,7 @@
     align-items: center;
     margin-bottom: 15px;
     padding: 0 10px;
+    
   }
   
   .company-controls button {
@@ -27,6 +29,7 @@
     font-size: 30px;
     cursor: pointer;
     font-weight: 300;
+     background-color:#FFFBEB;
   }
   
   /* TITLE */
@@ -160,4 +163,17 @@
       width: 100%;
     }
   }
+
+  .backButton2 {
+    width:25px;
+   height:25px;
+   background-color: white;
+   border-radius:5px;
+   border-color:#BC7C03;
+   border-style: solid;
+   border-width:1.5px;
+   position: relative;
+   right:520px;
+   top:30px;
+}
   

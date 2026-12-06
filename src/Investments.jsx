@@ -9,58 +9,58 @@ function InvestmentsSearch() {
     const companies = [
         {
             name: "Voltaris Energy",
-            image: "/images/3.png",
+            image: "public/Images/3.png",
             description: "Powering Progress, Storing Tomorrow. Develops advanced battery storage and energy-management solutions.",
             route: "/Companyi1"
         },
         {
             name: "Celestia Bioscience",
-            image: "/images/2.png",
+            image: "public/Images/2.png",
             description: "Discovering science, Advancing Life. Develops advanced biotechnology and laboratory solutions to support scientific research.",
-            route: "/Companyi2"
-        },
-        {
-            name: "TerraBloom",
-            image: "/images/4.png",
-            description: "Sustainable Farming. A Healthier Future. TerraBloom connects people with sustainable farms and eco-friendly projects, so you can invest in a greener tomorrow.",
-            route: "/Companyi3"
-        },
-        {
-            name: "Lumina",
-            image: "/images/5.png",
-            description: "Better Connections,Healthier Lives. Creates digital healthcare platforms that improve medical communication and coordination.",
-            route: "/Companyi4"
-        },
-        {
-            name: "AeroNova",
-            image: "/images/6.png",
-            description: "Beyond Horizons, Beyon Limits. Develops satellite technology and aerospace data systems to advance innovation.",
             route: "/Companyi5"
         },
         {
-            name: "Nexora AI",
-            image: "/images/7.png",
-            description: "A Smarter Tomorrow. Develops intelligent AI and automation solutions that improve business productivity.",
+            name: "TerraBloom",
+            image: "public/Images/4.png",
+            description: "Sustainable Farming. A Healthier Future. TerraBloom connects people with sustainable farms and eco-friendly projects, so you can invest in a greener tomorrow.",
             route: "/Companyi6"
         },
         {
-            name: "Brainwave",
-            image: "/images/8.png",
-            description: "Better Brains. Brighter Futures.NeuroNest offers science-backed learning tools and brain wellness products to help you focus, feel balaned and reach your full potential.",
+            name: "Lumina",
+            image: "public/Images/5.png",
+            description: "Better Connections,Healthier Lives. Creates digital healthcare platforms that improve medical communication and coordination.",
             route: "/Companyi7"
         },
         {
-            name: "Quantum Edge",
-            image: "/images/9.png",
-            description: "Where Precision meets Possibility. Designs intelligent robotic systems that improve industrial automation.",
+            name: "AeroNova",
+            image: "public/Images/6.png",
+            description: "Beyond Horizons, Beyon Limits. Develops satellite technology and aerospace data systems to advance innovation.",
             route: "/Companyi8"
         },
         {
+            name: "Nexora AI",
+            image: "public/Images/7.png",
+            description: "A Smarter Tomorrow. Develops intelligent AI and automation solutions that improve business productivity.",
+            route: "/Companyi2"
+        },
+        {
+            name: "Brainwave",
+            image: "public/Images/8.png",
+            description: "Better Brains. Brighter Futures.NeuroNest offers science-backed learning tools and brain wellness products to help you focus, feel balaned and reach your full potential.",
+            route: "/Companyi3"
+        },
+        {
             name: "VitaNova",
-            image: "/images/1.png",
+            image: "public/Images/1.png",
+            description: "A Healthier Tomorrow. Creates nutricious food products and sustainable alternatives for healthier lifestyles.",
+            route: "/Companyi4"
+        },
+        {
+            name: "TerraYield",
+            image: "public/Images/i1.png",
             description: "A Healthier Tomorrow. Creates nutricious food products and sustainable alternatives for healthier lifestyles.",
             route: "/Companyi9"
-        }
+        },
     ];
 
     return (
@@ -86,6 +86,8 @@ function InvestmentsSearch() {
                             src={company.image}
                             alt={company.name}
                         />
+
+                        
 
                         <h2 className="CompanyName">{company.name}</h2>
 

@@ -34,7 +34,7 @@ function ContactUs() {
           />
         </div>
 
-        <button type="submit" className="submit-button">
+        <button type="submit" className="submit-button" >
           Submit <span>▷</span>
         </button>
 

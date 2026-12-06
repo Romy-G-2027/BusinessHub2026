@@ -1,28 +1,22 @@
-
 import React from "react";
 import "./ContactCompany.css";
+import {ChevronLeft} from "lucide-react";
+import { useNavigate } from 'react-router-dom';
 
-function ContactCompany() {
+function ContactCompany({ onFourthNotification }) {
+  const navigate = useNavigate();
+  const handleSubmit = (e) => {
+    e.preventDefault();
+
+    console.log("Contact Us form submitted!");
+
+    if (onFourthNotification) {
+        onFourthNotification();
+    }
+};
   return (
-    <main className="company-main">
-
-      {/* BACK AND CLOSE BUTTONS */}
-
-      <div className="company-controls">
-        <button
-          type="button"
-          onClick={() => window.history.back()}
-        >
-          ‹
-        </button>
-
-        <button
-          type="button"
-          onClick={() => window.history.back()}
-        >
-          ×
-        </button>
-      </div>
+    <div className="company-main">
+    <a href="./Investments"><ChevronLeft className="backButton2"  size={24}/></a>
 
       <h1>Contact Company</h1>
 
@@ -35,7 +29,7 @@ function ContactCompany() {
 
       {/* CONTACT FORM */}
 
-      <form className="company-form">
+      <form className="company-form" onSubmit={handleSubmit}>
 
         <input
           type="text"
@@ -75,7 +69,7 @@ function ContactCompany() {
 
       </form>
 
-    </main>
+    </div>
   );
 }
 

@@ -1,7 +1,7 @@
 import './Companyi1.css'
 import {ChevronLeft} from "lucide-react";
 
-function Company7 () {
+function Company8 () {
     return (
         <div className= "companyInfo">
             <p className="companyName">Lumina Digital Health </p>
@@ -12,10 +12,10 @@ function Company7 () {
             healthcare services more accessible, organized, and effective.</p>
             <button className="InvestN">Invest Now</button>
             <button className="contactC">Contact Lumina Digital Health</button>
-            <img className="logo" src="public/Images/5.png" alt= "Logo Design" />
-            <img className="statisitcs" src="public/Images/Company7.png" alt= "Logo Design" />
+            <img className="logo" src="public/Images/6.png" alt= "Logo Design" />
+            <img className="statisitcs" src="public/Images/Company8.png" alt= "Logo Design" />
             <a href="./Investments"><ChevronLeft className="backButton" size={24}/></a>
         </div>
     );
 };
-export default Company7;
+export default Company8;

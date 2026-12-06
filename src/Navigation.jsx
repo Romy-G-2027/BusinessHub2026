@@ -52,12 +52,12 @@ function NavigationBar() {
     <Bell size={24} />
 </span>
 
-                <Link to="/Signin">
+                <Link to="/Signin" className="accountb">
                     <button>Sign Up</button>
                 </Link>
 
-                <Link to="/Login">
-                    <button>Log In</button>
+                <Link to="/Login" className="accountb">
+                    <button >Log In</button>
                 </Link>
 
             </div>

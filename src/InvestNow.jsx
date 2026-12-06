@@ -1,4 +1,4 @@
-/*import './InvestNow.css';
+import './InvestNow.css';
 import { ChevronLeft, X, SendHorizontal } from 'lucide-react';
 
 function InvestNow({closePopup}) {
@@ -10,15 +10,12 @@ function InvestNow({closePopup}) {
   return (
     <div className="popup-overlay">
       <div className="popup-box">
-        <button onClick={closePopup} className="invest-close">
+      <button onClick={closePopup} className="invest-close">
           <X />
-        </button>
+      </button>
     <main className="invest-request-page">
 
       <div className="invest-request-top">
-        <button className="invest-back">
-          <ChevronLeft />
-        </button>
       </div> 
 
       <div className="invest-request-heading">
@@ -61,7 +58,7 @@ function InvestNow({closePopup}) {
           </div>
         </section>
 
-        <section className="invest-amount-section">
+        <div className="invest-amount-section">
           <h3>Investment Amount</h3>
 
           <p>
@@ -75,7 +72,7 @@ function InvestNow({closePopup}) {
             placeholder="| UPLOAD HERE"
             required
           />
-        </section>
+        </div>
 
         <div className="invest-submit-section">
           <button type="submit">
@@ -89,4 +86,4 @@ function InvestNow({closePopup}) {
   );
 }
 
-export default InvestNow; */
+export default InvestNow; 
