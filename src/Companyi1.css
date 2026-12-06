@@ -1,0 +1,127 @@
+
+
+.companyInfo {
+    background-color:#FFFBEB;
+    height:1250px;
+}
+
+.companyName {
+    font-family: 'Momo Trust Display', sans-serif;
+    font-size: 45px;
+    position:relative;
+    top: 50px;
+    font-weight: 50px;
+    Color: black;
+}
+
+.description3 {
+    font-family: 'poppins' sans-serif;
+    color:black;
+    font-weight:550;
+    font-size:27px;
+    position:relative;
+    right:420px;
+    top:120px;
+}
+
+.information {
+    font-family: 'poppins' sans-serif;
+    color:black;
+    font-weight:450;
+    font-size:23px;
+    position:relative;
+    width:545px;
+    text-align:left;
+    left:70px;
+    top:135px;
+}
+.logo{
+    width:325px;
+    height:325px;
+    border-color:#BC7C03; 
+    border-style: solid;
+    border-width:1.5px;
+    position:relative;
+    top:-110px;
+    left:150px;
+}
+
+.InvestN {
+    background-color: #EAC47A;
+    color:black;
+    padding:10px;
+    padding-right:20px;
+    padding-left:20px;
+    position:relative;
+    bottom:150px;
+    right:155px;
+}
+
+.InvestN:hover {
+    background-color: #000000;
+    color:#BC7C03;
+    padding:10px;
+    padding-right:20px;
+    padding-left:20px;
+    position:relative;
+    bottom:150px;
+    right:155px;
+}
+
+.contactC {
+    background-color: rgb(255, 255, 255);
+    color:#BC7C03;
+    border-color:#BC7C03; 
+    border-style: solid;
+    border-width:1.5px;
+    padding:10px;
+    padding-right:20px;
+    padding-left:20px;
+    position:relative;
+    bottom:150px;
+    right:130px;
+}
+
+.contactC:hover {
+    background-color: #000000;
+    color:#BC7C03;
+    padding:10px;
+    padding-right:20px;
+    padding-left:20px;
+    position:relative;
+    bottom:150px;
+    right:130px;
+}
+
+.statisitcs {
+    width:982px;
+    height:650px;
+    position:relative;
+    left:12px;
+    bottom:110px;
+}
+
+.backButton {
+    width:25px;
+   height:25px;
+   background-color: white;
+   border-radius:5px;
+   border-color:#BC7C03;
+   border-style: solid;
+   border-width:1.5px;
+   position:relative;
+   bottom:1150px;
+   right: 965px;
+}
+/* 
+<div className= "companyInfo">
+            <p className="companyName">TerryYield</p>
+            <p>TerraYield is a sustainable agriculture and 
+            eco-investing platform that helps people support
+            responsible farming, renewable energy and reforestation projects---all while building long-term wealth. </p>
+            <button className="Invest">Invest Now</button>
+            <button className="contactC">Contact TerraYield</button>
+            <img className="logo" src="public/Images/i1.png" alt= "Logo Design" />
+            <img className="statisitcs" src="public/Images/Company0.png" alt= "Logo Design" />
+        </div>
+*/

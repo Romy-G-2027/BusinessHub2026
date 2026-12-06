@@ -1,24 +1,25 @@
-import './InvestNow.css';
+/*import './InvestNow.css';
 import { ChevronLeft, X, SendHorizontal } from 'lucide-react';
 
-function InvestNow() {
+function InvestNow({closePopup}) {
   const handleSubmit = (e) => {
     e.preventDefault();
     alert('Your investment request has been submitted!');
   };
 
   return (
+    <div className="popup-overlay">
+      <div className="popup-box">
+        <button onClick={closePopup} className="invest-close">
+          <X />
+        </button>
     <main className="invest-request-page">
 
       <div className="invest-request-top">
         <button className="invest-back">
           <ChevronLeft />
         </button>
-
-        <button className="invest-close">
-          <X />
-        </button>
-      </div>
+      </div> 
 
       <div className="invest-request-heading">
         <h1>Invest In This Company!</h1>
@@ -81,10 +82,11 @@ function InvestNow() {
             Submit <SendHorizontal size={17} />
           </button>
         </div>
-
       </form>
     </main>
+    </div>
+    </div>
   );
 }
 
-export default InvestNow;
+export default InvestNow; */
