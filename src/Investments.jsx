@@ -1,89 +1,107 @@
+
 import './Investments.css';
-import {Search} from "lucide-react";
+import { Search } from "lucide-react";
 import { useNavigate } from 'react-router-dom';
-import { useState } from "react";
 
-function InvestmentsSearch () {
+function InvestmentsSearch() {
     const navigate = useNavigate();
-   return (
-       <div id="InvestmentsGeneral">
 
+    const companies = [
+        {
+            name: "Voltaris Energy",
+            image: "/images/3.png",
+            description: "Powering Progress, Storing Tomorrow. Develops advanced battery storage and energy-management solutions.",
+            route: "/Companyi1"
+        },
+        {
+            name: "Celestia Bioscience",
+            image: "/images/2.png",
+            description: "Discovering science, Advancing Life. Develops advanced biotechnology and laboratory solutions to support scientific research.",
+            route: "/Companyi2"
+        },
+        {
+            name: "TerraBloom",
+            image: "/images/4.png",
+            description: "Sustainable Farming. A Healthier Future. TerraBloom connects people with sustainable farms and eco-friendly projects, so you can invest in a greener tomorrow.",
+            route: "/Companyi3"
+        },
+        {
+            name: "Lumina",
+            image: "/images/5.png",
+            description: "Better Connections,Healthier Lives. Creates digital healthcare platforms that improve medical communication and coordination.",
+            route: "/Companyi4"
+        },
+        {
+            name: "AeroNova",
+            image: "/images/6.png",
+            description: "Beyond Horizons, Beyon Limits. Develops satellite technology and aerospace data systems to advance innovation.",
+            route: "/Companyi5"
+        },
+        {
+            name: "Nexora AI",
+            image: "/images/7.png",
+            description: "A Smarter Tomorrow. Develops intelligent AI and automation solutions that improve business productivity.",
+            route: "/Companyi6"
+        },
+        {
+            name: "Brainwave",
+            image: "/images/8.png",
+            description: "Better Brains. Brighter Futures.NeuroNest offers science-backed learning tools and brain wellness products to help you focus, feel balaned and reach your full potential.",
+            route: "/Companyi7"
+        },
+        {
+            name: "Quantum Edge",
+            image: "/images/9.png",
+            description: "Where Precision meets Possibility. Designs intelligent robotic systems that improve industrial automation.",
+            route: "/Companyi8"
+        },
+        {
+            name: "VitaNova",
+            image: "/images/1.png",
+            description: "A Healthier Tomorrow. Creates nutricious food products and sustainable alternatives for healthier lifestyles.",
+            route: "/Companyi9"
+        }
+    ];
 
-           <h2 id="investmentTitle"> Investments </h2>
-           <input type="search" placeholder="Search"></input>
-           <Search size={24}/>
+    return (
+        <div id="InvestmentsGeneral">
 
+            <h2 id="investmentTitle">Investments</h2>
 
-           {/* From now on is the cards :*/}
+            <div className="InvestmentSearch">
+                <input type="search" placeholder="Search investments..." />
+                <Search size={24} />
+            </div>
 
+            <div className="InvestmentGrid">
+                {companies.map((company) => (
+                    <div className="iCard" key={company.name}>
 
-       <div className="InvestmentGrid">
-           <div className="iCard">
-           <h2 className="CompanyName">TerraYeild</h2>
-               <p className="CompanyDescription"> "Sustainable Farming. A Healthier Future." TerraYeild connects people with sustainable farms and eco-friendly projects, so you can invest in a greener tomorrow. </p>
-               <img></img>
-               <button className="LearnMore" onClick={() => navigate('/Companyi1')}>Learn More</button>
-           </div>
+                        <img
+                            className="CompanyImage"
+                            src={company.image}
+                            alt={company.name}
+                        />
 
-                    <div className="iCard">
-           <h2 className="CompanyName"> NeuroNest </h2>
-           <p className="CompanyDescription"> "Better Brains. Brighter Futures."NeuroNest offers science-backed learning tools and brain wellness products to help you focus, feel balaned and reach your full potential. </p>
-               <img></img>
-               <button className="LearnMore" onClick={() => navigate('/Companyi2')}> Learn More </button>
-           </div>
+                        <h2 className="CompanyName">{company.name}</h2>
 
-           <div className="iCard">
-           <h2 className="CompanyName"> ReThread </h2>
-           <p className="CompanyDescription"> "Give Clothes a Second Story." ReThread is a circular fashion marketplace where you can buy, sell and invest in pre-loved clothing and recycled textiles. Less waste. More style. A bigger tomorrow. </p>
-               <img></img>
-               <button className="LearnMore" onClick={() => navigate('/Companyi3')}> Learn More </button>
-           </div>
-         
-           <div className="iCard">
-           <h2 className="CompanyName"> MindfulMe </h2>
-           <p className="CompanyDescription"> "A healthier mind, a brighter you." MindfulMe is a mental wellness platform that offers guided meditations, journaling tools, and self-care resources to help you feel more balanced and present. </p>
-               <img></img>
-               <button className="LearnMore" onClick={() => navigate('/Companyi4')}> Learn More </button>
-           </div>
-          
-           <div className="iCard">
-           <h2 className="CompanyName"> AquaPure </h2>
-           <p className="CompanyDescription"> "Cleaner water. Healthier tomorrows." AquaPure provides innovative water filtration solutions for homes and communities, mkaing clean, safe drinking water accessible to everyone. </p>
-               <img></img>
-               <button className="LearnMore" onClick={() => navigate('/Companyi5')}>Learn More</button>
-           </div>
-       
-           <div className="iCard">
-           <h2 className="CompanyName"> PawPal </h2>
-           <p className="CompanyDescription"> "Happier pets. Brighter days." PawlPal is a pet care brand that offers high-quality, eco-friendly products and services to keep your furry friends healthy, happy, and well-loved. </p>
-               <img></img>
-               <button className="LearnMore" onClick={() => navigate('/Companyi6')}> Learn More </button>
-           </div>
-         
-           <div className="iCard">
-           <h2 className="CompanyName"> SolarTide </h2>
-           <p className="CompanyDescription"> "Clean energy. A brighter future." SolarTide designs and installs affordable solar energy systems for homes and businesses, helping people save money while reducimg their carbon footprints </p>
-               <img></img>
-               <button className="LearnMore" onClick={() => navigate('/Companyi7')}> Learn More </button>
-           </div>
-          
-           <div className="iCard">
-           <h2 className="CompanyName"> EcoBite </h2>
-           <p className="CompanyDescription"> "Good for you. Good for the Planet." EcoBite offers plant-based snacks and meals made from natural, sustainable ingredients. Delicious, nutritious, and better for the earth. </p>
-               <img></img>
-               <button className="LearnMore" onClick={() => navigate('/Companyi8')}> Learn More </button>
-           </div>
-         
-           <div className="iCard">
-           <h2 className="CompanyName"> SummitLearn </h2>
-           <p className="CompanyDescription"> "Real skills. Bigger dreams." SummitLearn is an online education platform that offers flexible courses in technology, business, and creative skills to help you reach your goals and build your future. </p>
-               <img></img>
-               <button className="LearnMore" onClick={() => navigate('/Companyi9')}> Learn More </button>
-       </div>
-       </div>
-       </div>
+                        <p className="CompanyDescription">
+                            {company.description}
+                        </p>
 
+                        <button
+                            className="LearnMore"
+                            onClick={() => navigate(company.route)}
+                        >
+                            Learn More
+                        </button>
 
-   );
+                    </div>
+                ))}
+            </div>
+
+        </div>
+    );
 }
+
 export default InvestmentsSearch;

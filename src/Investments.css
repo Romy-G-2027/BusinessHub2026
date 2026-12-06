@@ -81,7 +81,7 @@
    grid-column: 1;
    grid-row: 2;
 
-   font-size: 8px;
+   font-size: 12px;
    line-height: 1.4;
    color: #222;
 
@@ -181,7 +181,7 @@ button.LearnMore:hover {
    grid-column: 1;
    grid-row: 2;
 
-   font-size: 8px;
+   font-size: 10px;
    line-height: 1.4;
    color: #222;
 
@@ -233,4 +233,16 @@ button.LearnMore {
 
 button.LearnMore:hover {
    background: #C5A967 !important;
+}
+
+
+
+.CompanyImage {
+   width: 110px;
+   height: 110px;
+   border-radius: 50%;
+   object-fit: cover;
+   display: block;
+   margin: 15px auto;
+   border: 3px solid #D4AF37;
 }
