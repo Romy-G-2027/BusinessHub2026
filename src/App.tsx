@@ -1,5 +1,6 @@
 
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { useNavigate } from "react-router-dom";
 
 import NavigationBar from './Navigation';
 import Home from './Home';
@@ -9,7 +10,6 @@ import Signin from './Signin';
 import Login from './Login';
 import Marketplace from './Marketplace';
 import MyCart from './MyCart';
-import InvestNow from './InvestNow';
 import ServiceNumber1 from './ServiceN1';
 import ServiceNumber2 from './ServiceN2';
 import ServiceNumber3 from './ServiceN3';
@@ -26,13 +26,21 @@ import CompForm from './CompForm';
 import InvestForm from './InvestForm';
 import Payment from './Payment';
 import Forms from './Forms';
-import Notifications from './Notifications';
+import ContactUs from './ContactUs';
+import Companyi1 from './Companyi1';
+import Companyi2 from './Companyi2';
+import Companyi3 from './Companyi3';
+import Companyi4 from './Companyi4';
+import Companyi5 from './Companyi5';
+
+
 import './App.css';
 
 import { useState, useEffect } from "react";
 
 function App() {
     const [showNotification, setShowNotification] = useState(false);
+    
 
     function handleAddToCart() {
       setShowNotification(true);
@@ -73,13 +81,17 @@ function App() {
                 <Route path="/ServiceN9" element={<ServiceNumber9 onAddToCart={handleAddToCart}/>} />
 
 
-                <Route path="/InvestNow" element={<InvestNow />} />
                 <Route path="/InvestAgreement" element={<InvestAgreement />} />
                 <Route path="/CompForm" element={<CompForm />} />
                 <Route path="/InvestForm" element={<InvestForm />} />
                 <Route path="/Payment" element={<Payment />} />
                 <Route path="/Forms" element={<Forms/>}/>
-                <Route path="/Notifications" element={<Notifications/>}/>
+                <Route path="/ContactUs" element={<ContactUs/>} />
+                <Route path="/Companyi1" element={<Companyi1/>} />
+                <Route path="/Companyi2" element={<Companyi2/>} />
+                <Route path="/Companyi3" element={<Companyi3/>} />
+                <Route path="/Companyi4" element={<Companyi4/>} />
+                <Route path="/Companyi5" element={<Companyi5/>} />         
                 
             </Routes>
 

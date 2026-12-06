@@ -11,24 +11,26 @@
   font-family: 'Poppins', sans-serif;
   color: #000000;
 }
-.Title {
+.Home .Title {
   margin-top: 65px;
-  margin-bottom:45px;
-
+  font-size: 90px
 }
+
+
 .Home h1 {
   color: #000000;
-  font-size: 42px;
+  font-size: 32px;
 }
 .Home  p {
   box-sizing: border-box;
   width: 600px;
   padding: 15px;
-  margin-bottom: 25px;
+  /*margin-bottom: 20px;*/
+  font-size:  15px;
 }
 
 
-button {
+.Home button {
   background-color: #DFB361;
   font-family: 'Poppins', sans-serif;
   font-size: 15px;
@@ -39,7 +41,7 @@ button {
   border-radius: 8px;
   cursor: pointer;
 
-  margin-top: 10px;
+  /*margin-top: 10px;*/
   margin-bottom: 10px;
 
 }
@@ -59,16 +61,17 @@ button:hover {
 
 .Home .hP-introContainer{
   display: grid;
-  grid-template-columns: repeat(1, lfr);
+  grid-template-columns: 430px;
   gap: 15px;
 
-  margin-top: 49px;
+  margin-top: 10px;
   margin-left: 13px;
 }
 #BHTitle {
-  font-size: 85px;
+  font-size: 65px;
   font-family: 'Poppins', sans-serif;
-  margin-left: 20px;
+  text-align:left;
+  margin-left: 5px;
 }
 
 .Home .hP-introContainer p {
@@ -86,12 +89,17 @@ button:hover {
   height: 45px !important;
 }
 .Home h2 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 40px;
+  font-weight: 600;
   color: black;
+  
+  margin-bottom: 40px;
 }
 
 .Home .golden-street {
-  width: 343px;
-  height: 341px;
+  width: 363px;
+  height: 361px;
   margin-top: 32px;
 }
 
@@ -100,11 +108,10 @@ button:hover {
   display: grid;
   grid-template-columns: 450px 2fr;
   gap: 2rem;
-  font-size: 13px;
 }
 .Home .aboutInformation .cityView {
-  width: 341px;
-  height: 451px;
+  width: 411px;
+  height: 551px;
 }
 
 .Home .aboutInformation .leftColumn {
@@ -115,19 +122,19 @@ button:hover {
   margin-right: 30px;
 }
 .Home .aboutInformation .aboutBox p{
-  font-size: 12px;
+  font-size: 14px;
   line-height: 25px;
   text-align: left;
 }
 .Home .aboutInformation .percentagesContainer {
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
-  width: 600px;
-  height: 160px;
+  width: 630px;
+  height: 200px;
 
   margin-right: 10px;
-  font-size: 8px;
-  line-height: 11px;
+  font-size: 10px;
+  line-height: 13px;
   border-radius: 0px;
   background-color:#F2E0BE;
 }
@@ -138,8 +145,8 @@ button:hover {
 
 .Home .aboutInformation .percentagesContainer .percentagesBox h3 {
   font-family: 'Poppins', sans-serif;
-  font-weight: 50px;
-  font-size: 30px;
+  font-weight: 35px;
+  font-size: 32px;
 }
 
 .Home .WWOContainer {
@@ -191,16 +198,16 @@ button:hover {
   display: grid;
   grid-template-columns: repeat(3, 250px);
   justify-content: center;
-  gap: 100px;
+  gap: 130px;
   width: fit-content;
   margin: 0 auto;
 }
 
 .Home .HblackSquare{
   background-color: black;
-  width:250px;
-  min-height: 150px;
-  height: 160px;
+  width:280px;
+  min-height: 180px;
+  height: 190px;
   position: absolute;
 
   top: -15px;
@@ -216,9 +223,9 @@ button:hover {
 
 .Home .Hcard .HwhiteSquare {
   background-color: #fff7e8;
-  width: 250px;
-  min-height: 150px;
-  height: 160px;
+  width: 280px;
+  min-height: 180px;
+  height: 190px;
   position: relative;
 
   display: flex;
@@ -238,8 +245,13 @@ button:hover {
 }
 
 .Home .Hcard .Hstars{
+  max-width: 100px;
+  max-height:50px;
   width: 100px;
   height: 50px;
+
+  flex-shrink: 0;
+  object-fit: contain;
 }
 
 .Home .Hcard .Hdescription {

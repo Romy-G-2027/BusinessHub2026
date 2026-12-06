@@ -9,6 +9,31 @@
     height: 700px;
 }
 
+.Signin button {
+   background-color: #DFB361;
+   font-family: 'Poppins', sans-serif;
+   font-size: 15px;
+   font-weight: bold;
+   color: rgb(255, 255, 255);
+   padding: 12px 24px;
+   border: none;
+   border-radius: 8px;
+   cursor: pointer;
+ 
+   margin-top: 10px;
+   margin-bottom: 10px;
+ 
+ }
+
+ .Signin h2 {
+   color: black;
+   font-family:'Poppins', sans-serif;
+   font-weight: 600;
+   font-size: 40px;
+   margin-top: 30px;
+   margin-bottom: 40px;
+}
+
 #BHLogo {
    max-height: 210px;
    max-width: 300px;
